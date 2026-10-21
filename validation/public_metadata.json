@@ -1,0 +1,16 @@
+{
+  "Church_Only.blend": {
+    "fixed_size_file_browser_fields_redacted": 1,
+    "script_blocks_modified": false,
+    "block_offsets_preserved": true,
+    "zstd_round_trip_verified": true,
+    "known_local_user_and_project_paths_remaining": false
+  },
+  "Gothic_Duet.blend": {
+    "fixed_size_file_browser_fields_redacted": 1,
+    "script_blocks_modified": false,
+    "block_offsets_preserved": true,
+    "zstd_round_trip_verified": true,
+    "known_local_user_and_project_paths_remaining": false
+  }
+}

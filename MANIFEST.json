@@ -1,0 +1,109 @@
+{
+  "files": {
+    ".gitattributes": {
+      "bytes": 112,
+      "sha256": "81ca0af441211ba06c31259941dc29365a58459fe4e1e91a58092b2cfe47c05f"
+    },
+    ".gitignore": {
+      "bytes": 85,
+      "sha256": "4f41c5da7524cdee2f5a3d9c9ee9744cb6340d91bdec2107ded0d807f1ffc836"
+    },
+    "assets/human-base-rigged.glb": {
+      "bytes": 4994640,
+      "sha256": "7135e03b6259e970458deff3e0458610914d7c35164cae12611101361e4a5749"
+    },
+    "Church_Only.blend": {
+      "bytes": 10007410,
+      "sha256": "65d7bafb77063a7e29bcfea8dca70e0cd589271a965b113a1cb14411622baa29"
+    },
+    "Gothic_Duet.blend": {
+      "bytes": 10010251,
+      "sha256": "2576281e0c59c5ef228ee25c848f1e39c71d15c49f570e1f46ee274bc9692d32"
+    },
+    "inspiration_controls.py": {
+      "bytes": 9495,
+      "sha256": "b3e488a11416444db7065ce1bccb8b229a6e1d210d80da9a1f73ec66859c7502"
+    },
+    "LICENSE": {
+      "bytes": 1064,
+      "sha256": "5364e033b636c6db91ddc870c78aa070db6f94e89a35a3e9fe5e93f599a5c37f"
+    },
+    "LICENSE-ASSETS.md": {
+      "bytes": 1055,
+      "sha256": "f0ecb456b504182fd9a6dd27933f183cf4158b0828b5a52d69730d08dd1f5a06"
+    },
+    "licenses/CC-BY-4.0.txt": {
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    "licenses/CC0-1.0.txt": {
+      "bytes": 6962,
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+    },
+    "previews/church_only.png": {
+      "bytes": 2361802,
+      "sha256": "63e4314cc54bc52ca91f843e4f2f6bd13bb1cd2b6494e14d7b9a013045bd9da3"
+    },
+    "previews/duet_random_seed20.png": {
+      "bytes": 2421051,
+      "sha256": "ce7ceed157b6d7fbea032da1f3d41e35a560f3420898356f467dfa213a3f9f97"
+    },
+    "previews/duet_random_seed21.png": {
+      "bytes": 2423042,
+      "sha256": "c3d77b25805d7a9f179a19625cbbc99130a15bdba8d8b479b7465b58b693682a"
+    },
+    "previews/duet_random_seed23.png": {
+      "bytes": 2405576,
+      "sha256": "719f6fc82b84f6f39bc9f661a07b92e164cc13180e2d83c0eee6f65fe67b1722"
+    },
+    "README.md": {
+      "bytes": 4613,
+      "sha256": "493b4a9f965a4001ffdadbe9e7d88f48ffe02daa3edb674a17d9843069b09a1d"
+    },
+    "scripts/base_controls.py": {
+      "bytes": 5622,
+      "sha256": "3c8843c71f3519ea86c392a854c865059130db76e93e12dea72f233bbb7e6a64"
+    },
+    "scripts/build_all.py": {
+      "bytes": 1338,
+      "sha256": "23925469ec3ff526b8ae6a746afc5ffc0f86353f8fdcfb9288ae354129fc9561"
+    },
+    "scripts/build_base.py": {
+      "bytes": 12188,
+      "sha256": "a55bb30cf8f623fd129366d2f39582c7fd366e5b737e19ebd20b5eeaa15fe2ab"
+    },
+    "scripts/featured_pose.py": {
+      "bytes": 3832,
+      "sha256": "44352342e2be99985375c04e8ba42aa5c21af500b533ce0a809df93d25475c71"
+    },
+    "scripts/upgrade_humans.py": {
+      "bytes": 6770,
+      "sha256": "1f35b3026d18b8b6cc776fa29c59b5bd93c9054b321b99cb64ef9917fd800b44"
+    },
+    "THIRD_PARTY.md": {
+      "bytes": 1895,
+      "sha256": "ebee5c3beb2a6cc7aa1b83f254db6a75816f6ff002cbb68c3bccdf82aaffcef5"
+    },
+    "validation/original_random_compositions.json": {
+      "bytes": 27733,
+      "sha256": "dd8e84ad7597ff018d30c2b13615750a7f707a65f7e9695659904ec82745bd63"
+    },
+    "validation/public_metadata.json": {
+      "bytes": 502,
+      "sha256": "e223dd167e1893ed9d0c750766d33756189a61f1c905abee51a63844c485cb16"
+    },
+    "validation/README.md": {
+      "bytes": 1242,
+      "sha256": "64d0753ce67d5acdf77b2959948e896b0704bbc26b7277d5156ac0446abb52e9"
+    }
+  },
+  "python_syntax_checked": [
+    "inspiration_controls.py",
+    "scripts\\base_controls.py",
+    "scripts\\build_all.py",
+    "scripts\\build_base.py",
+    "scripts\\featured_pose.py",
+    "scripts\\upgrade_humans.py"
+  ],
+  "blender_rebuild_executed_during_packaging": false
+}

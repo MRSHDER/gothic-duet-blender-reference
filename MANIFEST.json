@@ -15,6 +15,10 @@
       "bytes": 4994640,
       "sha256": "7135e03b6259e970458deff3e0458610914d7c35164cae12611101361e4a5749"
     },
+    "BLENDER_BEGINNER_ZH.md": {
+      "bytes": 17652,
+      "sha256": "74d849d2800e61f8dc5d851be684125bec7780eaf254a870e34d625cbc49d04d"
+    },
     "Church_Only.blend": {
       "bytes": 10007410,
       "sha256": "65d7bafb77063a7e29bcfea8dca70e0cd589271a965b113a1cb14411622baa29"
@@ -24,8 +28,8 @@
       "sha256": "2576281e0c59c5ef228ee25c848f1e39c71d15c49f570e1f46ee274bc9692d32"
     },
     "GOTHIC_DUET.md": {
-      "bytes": 4613,
-      "sha256": "493b4a9f965a4001ffdadbe9e7d88f48ffe02daa3edb674a17d9843069b09a1d"
+      "bytes": 4758,
+      "sha256": "50f48fba15ab12eab272da23fe1fb5964837a482144334f7acc6a57ed392bd5b"
     },
     "inspiration_controls.py": {
       "bytes": 9495,
@@ -72,8 +76,8 @@
       "sha256": "719f6fc82b84f6f39bc9f661a07b92e164cc13180e2d83c0eee6f65fe67b1722"
     },
     "README.md": {
-      "bytes": 6344,
-      "sha256": "2695e18da7e186a7be872568a76f4b865a36232987133cc66362faa3e7af5b85"
+      "bytes": 6566,
+      "sha256": "352fb124b4ebee0156953276073465982486765966c6a918937e33622525dc56"
     },
     "scenes/alley-railing/layers/01_浅灰底色.png": {
       "bytes": 21241,
@@ -96,8 +100,8 @@
       "sha256": "2756855f27755f7e5cffbd77758a9bfcb41d03eeb8adc227bc0dddf86191c8c7"
     },
     "scenes/alley-railing/README.md": {
-      "bytes": 1582,
-      "sha256": "f7f0f1d10d0b056fec6d7db5d8208a940347cfb097c12dceeaa9185ba753e8d6"
+      "bytes": 1721,
+      "sha256": "2973a31b22099d5e427b605820db034e5570f73d0fd297915ffd2dfb1f049b8a"
     },
     "scenes/alley-railing/scene.blend": {
       "bytes": 96799,
@@ -128,8 +132,8 @@
       "sha256": "839e70adf58da1fa077738332c0fa884579a57679b79abd23cf684fc78129aff"
     },
     "scenes/chibi-rooftop/README.md": {
-      "bytes": 1662,
-      "sha256": "55bfbe0e29e9f7957a2db03dc35b42bda235923ef0e9209c2bdfb9f30ce20898"
+      "bytes": 1801,
+      "sha256": "1d4084b43f67a1e745a4f3adbba4fabb9542d99dac6d1ec464ddc154d87b81bc"
     },
     "scenes/chibi-rooftop/scene.blend": {
       "bytes": 312188,
@@ -156,8 +160,8 @@
       "sha256": "a6c918fca8c47f49acd9aedc2eb1e5bf3cc6200ac860e63fa3230ee9dd0355ac"
     },
     "scenes/dot-computer-room/README.md": {
-      "bytes": 1675,
-      "sha256": "672a9919d0ad5d9f94fb8c964573b6237bfb058913200a7abc948f8441408867"
+      "bytes": 1814,
+      "sha256": "cce6bed674e2e0c2d5cc961171fed113406b909d6f6f27d6644d715583334790"
     },
     "scenes/dot-computer-room/scene.blend": {
       "bytes": 121455,
@@ -200,8 +204,8 @@
       "sha256": "39edbe28b2f58675a76bacbf51921dc1c91db43607e29a5eac16d42cca94e0b9"
     },
     "scenes/gallery-candle/README.md": {
-      "bytes": 1950,
-      "sha256": "ad12ba508cafd8835007dcd7fd7b04826137a753563570e0c8f979ca03dca83c"
+      "bytes": 2089,
+      "sha256": "92b11f54e2fa4c7543ea2c2fb41242ab87b1aade6d6cee7cd11489084dcd3a2b"
     },
     "scenes/gallery-candle/scene.blend": {
       "bytes": 7850128,
@@ -252,8 +256,8 @@
       "sha256": "1754bba1d27c9a3bd9119f02675e4b0f7f1ce4255d5cde9d05369f2f1fe83c27"
     },
     "scenes/haru-street/README.md": {
-      "bytes": 1934,
-      "sha256": "db0d6bb9f6db5728e7f6a9d048fa2ca6ee1d46bc62581cbaa254684cf109d8cc"
+      "bytes": 2073,
+      "sha256": "41ae4c273dd82154a1492917442056a8bcfe5e37143a477cef0262f7f9db7190"
     },
     "scenes/haru-street/scene.blend": {
       "bytes": 2716526,
@@ -284,8 +288,8 @@
       "sha256": "ed8a01f6030c867dc5c250e166ce5f86d547357718929074df8b6ff22e8d0266"
     },
     "scenes/night-convenience-store/README.md": {
-      "bytes": 1600,
-      "sha256": "2dd57cce306ad09dd3c792cc8c02878964645ee6cd27a3900c13fe0d9efc3e96"
+      "bytes": 1739,
+      "sha256": "e081a6dd59e631ba02664d452a4d1b56d30027ec3e196cb7e3a4b8907ef8fe22"
     },
     "scenes/night-convenience-store/scene.blend": {
       "bytes": 233487,
@@ -304,8 +308,8 @@
       "sha256": "cf678b0aee4198bf4adff477a227a79da5b25dfa08d7737bfc8651388ef160ea"
     },
     "scenes/night-rooftop-city/README.md": {
-      "bytes": 1437,
-      "sha256": "018c48a629c58669dc8cdab74342b2c9eba123b0038ade8c06a239bc7e5b1cdd"
+      "bytes": 1576,
+      "sha256": "681a7db3ba89f5f45babf3caf995ab2730eeac1089525f7fc257e3fbdb9cf90c"
     },
     "scenes/night-rooftop-city/scene.blend": {
       "bytes": 527928,
@@ -328,8 +332,8 @@
       "sha256": "393768476cc73e87be460556eb99e91028b88025736e6567864cd4b3451ee898"
     },
     "scenes/white-laboratory/README.md": {
-      "bytes": 1457,
-      "sha256": "dda652907e4868077a0856949ac305e296e2c1c311cb1a83cdfa29de053047e3"
+      "bytes": 1596,
+      "sha256": "a74220bbab67b0aa35ef7aefd2447ad08bb495b0d2c2f8db27e5de6a696f609b"
     },
     "scenes/white-laboratory/scene.blend": {
       "bytes": 165058,
@@ -388,8 +392,8 @@
       "sha256": "5b18e118b9f84ec8a91108658b2b97e1aa7ce04e1fa4b1d84072b918c90c6ee5"
     },
     "scenes/window-desk/README.md": {
-      "bytes": 1805,
-      "sha256": "45c7a3f5671c8b9276fc0d0f17c667bfa5248cb964922082046e7cff5d6db6a5"
+      "bytes": 1944,
+      "sha256": "758ceac1f4a42c72f384e97f4030381986ed9c6dd94cfebf275c0109da12c295"
     },
     "scenes/window-desk/scene.blend": {
       "bytes": 198033,

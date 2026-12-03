@@ -6,6 +6,8 @@ Q 版人物在窗边书桌画画，包含桌椅、书架、纸笔和房间，多
 
 ## 下载与使用
 
+第一次用 Blender？先看 [中文新手教程](../../BLENDER_BEGINNER_ZH.md)，从打开模型、调整机位到导出完整图层。
+
 - [可编辑 Blender 工程](scene.blend)
 - [预览图](preview.jpg)
 - [高清图与其他角度](images/)

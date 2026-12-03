@@ -1,7 +1,7 @@
 {
   "description": "Published file inventory. MANIFEST.json excludes itself and .git internals.",
-  "model_count": 14,
-  "new_models": 12,
+  "model_count": 15,
+  "new_models": 13,
   "files": {
     ".gitattributes": {
       "bytes": 158,
@@ -80,8 +80,8 @@
       "sha256": "83fc524697aed9cae0ee3b2f0137e36e33288b87ec69aace9d55f1ad0d1c2e3a"
     },
     "README.md": {
-      "bytes": 7770,
-      "sha256": "7bfca5d1d0c3e95b76c21d21d578c5138c671bd1fb20ac183c0b8f02c58ba0e4"
+      "bytes": 8243,
+      "sha256": "1118bb36e7aafba14f89537f486ede9a63878c20728c17101056261dbce5e30f"
     },
     "scenes/alley-railing/layers/01_浅灰底色.png": {
       "bytes": 21241,
@@ -323,6 +323,82 @@
       "bytes": 2716526,
       "sha256": "476e8a8d6d09848e318127c5bea3131575891a4f21d79274897c93582a35f437"
     },
+    "scenes/mist-glasshouse/images/01_主视角.png": {
+      "bytes": 1700226,
+      "sha256": "8e87060e1315a819b67daac03be4565bb30239744691b7681ef798f9585f81c2"
+    },
+    "scenes/mist-glasshouse/images/02_广角全景.png": {
+      "bytes": 1716748,
+      "sha256": "afdee94f1aedac5bce8efdc6426b1e689615b3321f503c3450e1c13762632b4f"
+    },
+    "scenes/mist-glasshouse/images/03_反向视角.png": {
+      "bytes": 1568372,
+      "sha256": "5331a515b62ed96711b83ad35eb7b4a394dffa08747b1f046643184d56ef40f6"
+    },
+    "scenes/mist-glasshouse/images/04_侧面视角.png": {
+      "bytes": 1709626,
+      "sha256": "c9028a40b4a6da8ef3ced32c1fc20a25f398090c70f776b0b0da245a933c9ba8"
+    },
+    "scenes/mist-glasshouse/layers/01_主视角/01_完整背景.png": {
+      "bytes": 1651627,
+      "sha256": "f28618f0ff935568f0167447eaf41ec9cb3bc18207779d91c474f3bce47cc874"
+    },
+    "scenes/mist-glasshouse/layers/01_主视角/02_带玻璃光影的前景.png": {
+      "bytes": 1969837,
+      "sha256": "d0a84c3f10b72dce755d1c72bc79f633953cbc588b4a6347422fc7081c27ac0f"
+    },
+    "scenes/mist-glasshouse/layers/02_广角全景/01_完整背景.png": {
+      "bytes": 1675928,
+      "sha256": "3e2d320092c34f644bd8a337eee15f72c3bf54a89bcd2de9ea983e08a7c85381"
+    },
+    "scenes/mist-glasshouse/layers/02_广角全景/02_带玻璃光影的前景.png": {
+      "bytes": 1216428,
+      "sha256": "fb1eb63f349ddafaed8f03c24c3ff7212268f5d54e494a3a683289b2e21e9499"
+    },
+    "scenes/mist-glasshouse/layers/03_反向视角/01_完整背景.png": {
+      "bytes": 1561202,
+      "sha256": "f9544d92d013358b4816ded7a2173b23c1713808a7b7c31ed84a7b84bbafb59b"
+    },
+    "scenes/mist-glasshouse/layers/03_反向视角/02_带玻璃光影的前景.png": {
+      "bytes": 1078242,
+      "sha256": "25c6ab9d1ed0c7a29c5799768a0f06c7405d1dafacde274bc932c4385871a9a8"
+    },
+    "scenes/mist-glasshouse/layers/04_侧面视角/01_完整背景.png": {
+      "bytes": 1604169,
+      "sha256": "9c470c2bb2ff738254dffd9924d9a8007e0c04e10cc6de4c4f3c9f3b67e5786c"
+    },
+    "scenes/mist-glasshouse/layers/04_侧面视角/02_带玻璃光影的前景.png": {
+      "bytes": 1316967,
+      "sha256": "55c8613d366f940ee9a094d6ab067654eb1635f222bfaf507b75957e63d5fc79"
+    },
+    "scenes/mist-glasshouse/layers/单独植物素材/01_主视角_屋架垂藤与门边蕨丛.png": {
+      "bytes": 929120,
+      "sha256": "f3e1533e7042e900e70cff8626abb3cf69f07d740312bf2fe399f8c9e5af5875"
+    },
+    "scenes/mist-glasshouse/layers/单独植物素材/02_广角全景_屋架垂藤与左侧标本.png": {
+      "bytes": 630511,
+      "sha256": "1f50e32e2bf359962fb3a9fa8d45598c749d246f27a22b18e58941276c82361b"
+    },
+    "scenes/mist-glasshouse/layers/单独植物素材/03_反向视角_屋架垂藤.png": {
+      "bytes": 479505,
+      "sha256": "d3637c11a873459e30d24d6807633684370d0632a0cbbe5fd632af42681b10de"
+    },
+    "scenes/mist-glasshouse/layers/单独植物素材/04_侧面视角_食虫植物标本与展签.png": {
+      "bytes": 813876,
+      "sha256": "0855b32d2b5e24957aa262123d2eee17308c462ccc61530dd07fd9b1488656e4"
+    },
+    "scenes/mist-glasshouse/preview.jpg": {
+      "bytes": 324195,
+      "sha256": "9763b07f43b5edd60ef0348cd307370dbf9230ed63b9cc9aff9bd1b9b67797b4"
+    },
+    "scenes/mist-glasshouse/README.md": {
+      "bytes": 3361,
+      "sha256": "b9e5545d53425332911a44b1976f31fc63ed30467c3845d8ca273007087b0634"
+    },
+    "scenes/mist-glasshouse/scene.blend": {
+      "bytes": 9960975,
+      "sha256": "3e62ccb71f83af817b36a84a6a06606d7637c4e8cdfd6f2bd7de07c25478eee7"
+    },
     "scenes/night-convenience-store/images/01_便利店夜景.png": {
       "bytes": 5274362,
       "sha256": "e0890bcad9020e0d275c1c6c66ab2f82fb3339fe72dc4343b23a46079dbfcbe3"
@@ -488,8 +564,8 @@
       "sha256": "c72107da1eb88b4e5595c75ffa5f9bb580d9c9f1ca531f5f89d6a3e9f08747f8"
     },
     "SCENES.json": {
-      "bytes": 8713,
-      "sha256": "f932359d3f1cbd4b0bb2b367ed6e5e6258e3a1d7849551e2aa12baa304c30c44"
+      "bytes": 10093,
+      "sha256": "fcb357c59117803ef9667849b730f432d7dd928da289876346f3da0b103babdc"
     },
     "scripts/base_controls.py": {
       "bytes": 5622,
@@ -520,8 +596,8 @@
       "sha256": "4e54d84be939406fb15ce38e50343d3e32dac35e7f428373a8fe4a635d93b4a1"
     },
     "validation/collection-publication.json": {
-      "bytes": 27380,
-      "sha256": "861201df8c92af262a6e20c1f3ec6bfc28e3a798d74ff5d97f009bd8441ae021"
+      "bytes": 32162,
+      "sha256": "f53ef30cb2a2cd4bdc7003002ec091d0f7d201091072f95aab435ba6913c3497"
     },
     "validation/original_random_compositions.json": {
       "bytes": 27733,

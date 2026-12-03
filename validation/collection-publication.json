@@ -470,9 +470,54 @@
       "zstd_round_trip_verified": true,
       "reopened_after_metadata_cleanup": true,
       "rendered_during_publication": false
+    },
+    {
+      "scene": "mist-glasshouse",
+      "model": "scenes/mist-glasshouse/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 283,
+      "mesh_count": 172,
+      "scenes": [
+        {
+          "name": "Mist gallery | botanical passage",
+          "camera": "01 | Condensed glass and garden doors",
+          "resolution": [
+            832,
+            1248
+          ]
+        }
+      ],
+      "camera_markers": [
+        {
+          "frame": 1,
+          "camera": "01 | Condensed glass and garden doors"
+        },
+        {
+          "frame": 36,
+          "camera": "02 | Entrance and glass floor"
+        },
+        {
+          "frame": 71,
+          "camera": "03 | Return through the passage"
+        },
+        {
+          "frame": 106,
+          "camera": "04 | Insectivorous plant display"
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "rendered_during_publication": false
     }
   ],
-  "new_model_count": 12,
+  "new_model_count": 13,
   "rendered_during_publication": false,
   "png_checks": [
     {
@@ -1103,6 +1148,150 @@
         1216
       ],
       "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/images/01_主视角.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/images/02_广角全景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/images/03_反向视角.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/images/04_侧面视角.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/01_主视角/01_完整背景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/01_主视角/02_带玻璃光影的前景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/02_广角全景/01_完整背景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/02_广角全景/02_带玻璃光影的前景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/03_反向视角/01_完整背景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/03_反向视角/02_带玻璃光影的前景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/04_侧面视角/01_完整背景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/04_侧面视角/02_带玻璃光影的前景.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/单独植物素材/01_主视角_屋架垂藤与门边蕨丛.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/单独植物素材/02_广角全景_屋架垂藤与左侧标本.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/单独植物素材/03_反向视角_屋架垂藤.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/mist-glasshouse/layers/单独植物素材/04_侧面视角_食虫植物标本与展签.png",
+      "size": [
+        832,
+        1248
+      ],
+      "alpha_channel": true,
       "crc_and_pixel_stream_valid": true
     }
   ],

@@ -1,7 +1,7 @@
 {
   "description": "Published file inventory. MANIFEST.json excludes itself and .git internals.",
-  "model_count": 11,
-  "new_models": 9,
+  "model_count": 14,
+  "new_models": 12,
   "files": {
     ".gitattributes": {
       "bytes": 158,
@@ -75,9 +75,13 @@
       "bytes": 2405576,
       "sha256": "719f6fc82b84f6f39bc9f661a07b92e164cc13180e2d83c0eee6f65fe67b1722"
     },
+    "previews/transit-nine-views.jpg": {
+      "bytes": 388455,
+      "sha256": "83fc524697aed9cae0ee3b2f0137e36e33288b87ec69aace9d55f1ad0d1c2e3a"
+    },
     "README.md": {
-      "bytes": 6566,
-      "sha256": "352fb124b4ebee0156953276073465982486765966c6a918937e33622525dc56"
+      "bytes": 7770,
+      "sha256": "7bfca5d1d0c3e95b76c21d21d578c5138c671bd1fb20ac183c0b8f02c58ba0e4"
     },
     "scenes/alley-railing/layers/01_浅灰底色.png": {
       "bytes": 21241,
@@ -106,6 +110,34 @@
     "scenes/alley-railing/scene.blend": {
       "bytes": 96799,
       "sha256": "14bad3abb3d69e752e32f0dd4637552bc4bf1bca8bce461868368c1a6f8072e9"
+    },
+    "scenes/arcade-pool/images/02_反向机位.png": {
+      "bytes": 1151339,
+      "sha256": "1555c000f2d547c0970ed501e4f0b64e8ce95fb2d36261c7388aa44dbbd9f1a7"
+    },
+    "scenes/arcade-pool/images/03_侧向机位.png": {
+      "bytes": 1125545,
+      "sha256": "8c4b658267bd35603b8db187d563a4e0ebc491fb3e3a36647f62689048062fa9"
+    },
+    "scenes/arcade-pool/layers/01_完整泳池与拱廊.png": {
+      "bytes": 1394040,
+      "sha256": "01d14d7192e3d7b778b4ec516db62154e2916ebe674a40c62dcd54029a8a1867"
+    },
+    "scenes/arcade-pool/layers/02_入水扶手.png": {
+      "bytes": 591187,
+      "sha256": "d1efc73ab9833856c752932efbde4bc6f0abd93dfed8df1ece4ed827ba303bcc"
+    },
+    "scenes/arcade-pool/preview.png": {
+      "bytes": 1205531,
+      "sha256": "d2cda16b3a8b328204e4e7aed067043300d1437d1fae8d045714e2baacc2768b"
+    },
+    "scenes/arcade-pool/README.md": {
+      "bytes": 1710,
+      "sha256": "9253aca96f6de77c9248c15f1474297aeab701942731b6c6a5931bc42ffc85a4"
+    },
+    "scenes/arcade-pool/scene.blend": {
+      "bytes": 802896,
+      "sha256": "ada7ad4a96a0e50b2708e4c3a9e90a185fb9269a03da2e130ae885eeb1f67c72"
     },
     "scenes/chibi-rooftop/layers/01_天空.png": {
       "bytes": 84289,
@@ -138,6 +170,34 @@
     "scenes/chibi-rooftop/scene.blend": {
       "bytes": 312188,
       "sha256": "3f3137f6f3b41fda83b38654398812c6170a40550bf3ce4c712aef950c7274fd"
+    },
+    "scenes/crosstown-bus/images/02_反向机位.png": {
+      "bytes": 776642,
+      "sha256": "90bb6c9aea90df9a9a5041d93c1eb42432c05e6a8b798d44d13e9cc70fb855bc"
+    },
+    "scenes/crosstown-bus/images/03_侧向机位.png": {
+      "bytes": 732891,
+      "sha256": "8cede4d501080efb50d9bd245c75334e57d681e2fe684a6ef059ac77fe552567"
+    },
+    "scenes/crosstown-bus/layers/01_完整车厢与街道.png": {
+      "bytes": 838336,
+      "sha256": "b6eb09dcee75e9f421a4cc6377b32c3f86a7e13c0f2a398b9056e8bc438505a5"
+    },
+    "scenes/crosstown-bus/layers/02_扶杆与吊环.png": {
+      "bytes": 524800,
+      "sha256": "8484ccf2cb761fd63df5abed5394003b36bbc8745488282667ac6e64ad746454"
+    },
+    "scenes/crosstown-bus/preview.png": {
+      "bytes": 755463,
+      "sha256": "110f485135cb2b0319985094ef20b3820f12b702dff862bd135ff8b75d94cdca"
+    },
+    "scenes/crosstown-bus/README.md": {
+      "bytes": 1733,
+      "sha256": "05749e3863c8752b2a42bd14e4c9bf191ef57e69410dc0c0590701ae4c32a282"
+    },
+    "scenes/crosstown-bus/scene.blend": {
+      "bytes": 278156,
+      "sha256": "4b2874d9e055d941e61bd61d84defbe303af1792984d41198223cec622101b50"
     },
     "scenes/dot-computer-room/layers/01_夜色底色.png": {
       "bytes": 21244,
@@ -315,6 +375,34 @@
       "bytes": 527928,
       "sha256": "a6b930a7c2c1c3507e82caef48e49093576431c3ff609b9e956902e58af53103"
     },
+    "scenes/tidal-train/images/02_反向机位.png": {
+      "bytes": 942997,
+      "sha256": "f217b8b324b5fa038843b0a822433ada8af02f104d1ef2a7b7f09afbac05ac7a"
+    },
+    "scenes/tidal-train/images/03_侧向机位.png": {
+      "bytes": 909745,
+      "sha256": "0ce11336f2f89617934fc196894077b01583d5e2db9010b6296df9a76670dccf"
+    },
+    "scenes/tidal-train/layers/01_完整干燥车厢.png": {
+      "bytes": 1014550,
+      "sha256": "5bdb4be3f039bc816720ad0cc0948fec51139a9071a3df4c2964a72387e898c3"
+    },
+    "scenes/tidal-train/layers/02_浅水与倒影.png": {
+      "bytes": 630902,
+      "sha256": "8cdf7ff3511872d493ed4433608249398100a344494c757a3ca34d2270f20539"
+    },
+    "scenes/tidal-train/preview.png": {
+      "bytes": 931108,
+      "sha256": "487f272ac12883e5d413624b47775be5788f3eaf939d6a87ba371ebbaffffdb0"
+    },
+    "scenes/tidal-train/README.md": {
+      "bytes": 1695,
+      "sha256": "1832c62a00948cebe058728b590c01f31d2366648869766148c10cb47a16b343"
+    },
+    "scenes/tidal-train/scene.blend": {
+      "bytes": 1996264,
+      "sha256": "d1322ba408336fba091aa8f37fe8d218d3422d0d992bf7557c8b2b63a18ba65b"
+    },
     "scenes/white-laboratory/layers/01_完整实验室背景.png": {
       "bytes": 2878467,
       "sha256": "b8f7ba30b3a42810e1605d157358ab2f50dda2f743a01d0297605c2e94cbbe91"
@@ -400,8 +488,8 @@
       "sha256": "c72107da1eb88b4e5595c75ffa5f9bb580d9c9f1ca531f5f89d6a3e9f08747f8"
     },
     "SCENES.json": {
-      "bytes": 6920,
-      "sha256": "d6d5d2e7230c28d01f621d7f6786e370d7b2aee4dd78487aaf53934908197c76"
+      "bytes": 8713,
+      "sha256": "f932359d3f1cbd4b0bb2b367ed6e5e6258e3a1d7849551e2aa12baa304c30c44"
     },
     "scripts/base_controls.py": {
       "bytes": 5622,
@@ -432,8 +520,8 @@
       "sha256": "4e54d84be939406fb15ce38e50343d3e32dac35e7f428373a8fe4a635d93b4a1"
     },
     "validation/collection-publication.json": {
-      "bytes": 21171,
-      "sha256": "aa4f05f794ada412fa2e9faf19b1da938f8a0d3fdb3852df0689fa7908ca7c80"
+      "bytes": 27380,
+      "sha256": "861201df8c92af262a6e20c1f3ec6bfc28e3a798d74ff5d97f009bd8441ae021"
     },
     "validation/original_random_compositions.json": {
       "bytes": 27733,

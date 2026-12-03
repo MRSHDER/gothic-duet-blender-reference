@@ -1,10 +1,10 @@
 # Blender 绘画参考场景合集
 
-给绘画构图、透视和光影参考使用的可编辑 Blender 场景。包括屋顶夜景、窗边室内、白色实验室、城市街景、便利店，以及最早的双人哥特教堂。
+给绘画构图、透视和光影参考使用的可编辑 Blender 场景。可以进车厢找机位、沿泳池拱廊观察水面，也可以从屋顶夜景、室内、实验室、街景和教堂中挑选构图。
 
 可以直接下载模型调整机位、摆放和灯光，也可以把已有 PNG 图层导入绘画软件。这些场景按画面需要搭建，完成度从布局草模到较细致的背景不同；每一项都注明了内容和使用边界。
 
-**共 11 个 Blender 工程：场景合集 9 个，原有教堂 2 个。** Haru 的四种配色保存在同一个工程内。
+**共 14 个 Blender 工程**，包括场景目录中的 12 个工程和 2 个教堂工程。Haru 的四种配色保存在同一个工程内。
 
 **第一次用 Blender？先看 [中文新手教程：打开模型、调机位、改灯光、导出完整透明图层](BLENDER_BEGINNER_ZH.md)。** 从第一次出图开始，附无小键盘操作方法和常见问题。
 
@@ -12,10 +12,17 @@
 
 点击场景名称查看简介、模型和图层。缩略图为实际制作时的预览，不是本次上传重新生成的图。
 
-最近制作：[夜间便利店](scenes/night-convenience-store/) · [Haru 城市街景](scenes/haru-street/)。
+**新收录**　[冷紫光公交车](scenes/crosstown-bus/) · [浅水列车](scenes/tidal-train/) · [拱廊泳池](scenes/arcade-pool/)
+
+下图每一行都是同一个三维空间。从左到右是主机位、反向和侧向，对应 Blender 时间轴第 **1、36、71 帧**。三个场景都附有主机位的完整底图和透明前景。
+
+<img src="previews/transit-nine-views.jpg" width="660" alt="公交车、浅水列车、拱廊泳池各三个实渲机位，分别展示正向、反向和侧向视野">
 
 | 预览 | 场景 | 内容 |
 | --- | --- | --- |
+| <img src="scenes/crosstown-bus/preview.png" width="220" alt="公交车内面向驾驶区"> | [冷紫光公交车](scenes/crosstown-bus/) | 从前挡风玻璃看街道，回头看座椅，或从侧门取景。扶杆和吊环可作为绘画前景。 |
+| <img src="scenes/tidal-train/preview.png" width="220" alt="列车过道上的水纹和窗光"> | [浅水列车](scenes/tidal-train/) | 水面漫到座椅边，两端都有车门。可隐藏水面研究车厢结构，也可换机位观察顶灯与窗光的倒影。 |
+| <img src="scenes/arcade-pool/preview.png" width="220" alt="泳池旁的连续拱廊和入水扶手"> | [拱廊泳池](scenes/arcade-pool/) | 九跨拱廊围合出池边步道，可从水线、对岸或廊内观察水下台阶和双扶手。 |
 | <img src="scenes/chibi-rooftop/preview.png" width="220" alt="屋顶夜景 · Q版白模"> | [屋顶夜景 · Q版白模](scenes/chibi-rooftop/) | 带骨骼的 Q 版白模坐在屋檐边，俯看远处城市。正方形、稍俯视构图，可调整坐姿、机位与灯光。 |
 | <img src="scenes/window-desk/preview.jpg" width="220" alt="窗边书桌"> | [窗边书桌](scenes/window-desk/) | Q 版人物在窗边书桌画画，包含桌椅、书架、纸笔和房间，多角度及手部特写可供绘画参考。 |
 | <img src="scenes/gallery-candle/preview.jpg" width="220" alt="相框墙与烛台"> | [相框墙与烛台](scenes/gallery-candle/) | 偏西欧室内的相框墙，Q 版白模一手抬起、另一手持烛台。相框画芯留白，附人物手势和烛光近景。 |

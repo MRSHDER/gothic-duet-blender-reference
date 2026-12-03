@@ -173,6 +173,54 @@
         "01_便利店夜景.png",
         "02_同机位白模.png"
       ]
+    },
+    {
+      "slug": "crosstown-bus",
+      "title": "冷紫光公交车",
+      "description": "驾驶区、两排座椅与窗外街道构成一辆完整公交车，三个机位覆盖前挡风玻璃、车尾与侧门。",
+      "third": [],
+      "note": "第 1、36、71 帧分别对应主机位、反向、侧向。绘画图层取自主机位，底图单独渲染。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_完整车厢与街道.png",
+        "02_扶杆与吊环.png"
+      ],
+      "image_files": [
+        "02_反向机位.png",
+        "03_侧向机位.png"
+      ]
+    },
+    {
+      "slug": "tidal-train",
+      "title": "浅水列车",
+      "description": "两端车门之间的水面映出成排顶灯和座椅，可在同一车厢观察不同方向的倒影。",
+      "third": [],
+      "note": "第 1、36、71 帧分别对应主机位、反向、侧向。绘画图层取自主机位，底图单独渲染。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_完整干燥车厢.png",
+        "02_浅水与倒影.png"
+      ],
+      "image_files": [
+        "02_反向机位.png",
+        "03_侧向机位.png"
+      ]
+    },
+    {
+      "slug": "arcade-pool",
+      "title": "拱廊泳池",
+      "description": "九跨拱廊沿池边展开，水下台阶与双扶手连接岸边与池体，有贴水、反向和廊内三种视角。",
+      "third": [],
+      "note": "第 1、36、71 帧分别对应主机位、反向、侧向。绘画图层取自主机位，底图单独渲染。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_完整泳池与拱廊.png",
+        "02_入水扶手.png"
+      ],
+      "image_files": [
+        "02_反向机位.png",
+        "03_侧向机位.png"
+      ]
     }
   ]
 }

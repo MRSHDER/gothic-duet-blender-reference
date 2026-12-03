@@ -347,9 +347,132 @@
       "zstd_round_trip_verified": true,
       "reopened_after_metadata_cleanup": true,
       "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "crosstown-bus",
+      "model": "scenes/crosstown-bus/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 1863,
+      "mesh_count": 183,
+      "scenes": [
+        {
+          "name": "Crosstown 07 | City bus",
+          "camera": "01  Main • towards front windshield",
+          "resolution": [
+            672,
+            960
+          ]
+        }
+      ],
+      "camera_markers": [
+        {
+          "frame": 1,
+          "camera": "01  Main • towards front windshield"
+        },
+        {
+          "frame": 36,
+          "camera": "02  Reverse • looking back through entire aisle"
+        },
+        {
+          "frame": 71,
+          "camera": "03  Side • passenger window and entry"
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "rendered_during_publication": false
+    },
+    {
+      "scene": "tidal-train",
+      "model": "scenes/tidal-train/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 616,
+      "mesh_count": 510,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "01  |  Aisle / north",
+          "resolution": [
+            768,
+            1024
+          ]
+        }
+      ],
+      "camera_markers": [
+        {
+          "frame": 1,
+          "camera": "01  |  Aisle / north"
+        },
+        {
+          "frame": 36,
+          "camera": "02  |  Opposite end"
+        },
+        {
+          "frame": 71,
+          "camera": "03  |  Window seats and tide"
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "rendered_during_publication": false
+    },
+    {
+      "scene": "arcade-pool",
+      "model": "scenes/arcade-pool/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 199,
+      "mesh_count": 169,
+      "scenes": [
+        {
+          "name": "03   /   The still baths",
+          "camera": "CAM 01 • Waterline",
+          "resolution": [
+            896,
+            1216
+          ]
+        }
+      ],
+      "camera_markers": [
+        {
+          "frame": 1,
+          "camera": "CAM 01 • Waterline"
+        },
+        {
+          "frame": 36,
+          "camera": "CAM 02 • Return gallery"
+        },
+        {
+          "frame": 71,
+          "camera": "CAM 03 • Crossing"
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "rendered_during_publication": false
     }
   ],
-  "new_model_count": 9,
+  "new_model_count": 12,
   "rendered_during_publication": false,
   "png_checks": [
     {
@@ -845,6 +968,141 @@
         2048
       ],
       "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/crosstown-bus/images/02_反向机位.png",
+      "size": [
+        672,
+        960
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/crosstown-bus/images/03_侧向机位.png",
+      "size": [
+        672,
+        960
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/crosstown-bus/layers/01_完整车厢与街道.png",
+      "size": [
+        672,
+        960
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/crosstown-bus/layers/02_扶杆与吊环.png",
+      "size": [
+        672,
+        960
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/crosstown-bus/preview.png",
+      "size": [
+        672,
+        960
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/tidal-train/images/02_反向机位.png",
+      "size": [
+        768,
+        1024
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/tidal-train/images/03_侧向机位.png",
+      "size": [
+        768,
+        1024
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/tidal-train/layers/01_完整干燥车厢.png",
+      "size": [
+        768,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/tidal-train/layers/02_浅水与倒影.png",
+      "size": [
+        768,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/tidal-train/preview.png",
+      "size": [
+        768,
+        1024
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/arcade-pool/images/02_反向机位.png",
+      "size": [
+        896,
+        1216
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/arcade-pool/images/03_侧向机位.png",
+      "size": [
+        896,
+        1216
+      ],
+      "alpha_channel": false,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/arcade-pool/layers/01_完整泳池与拱廊.png",
+      "size": [
+        896,
+        1216
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/arcade-pool/layers/02_入水扶手.png",
+      "size": [
+        896,
+        1216
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/arcade-pool/preview.png",
+      "size": [
+        896,
+        1216
+      ],
+      "alpha_channel": false,
       "crc_and_pixel_stream_valid": true
     }
   ],

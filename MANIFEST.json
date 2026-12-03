@@ -1,7 +1,7 @@
 {
   "description": "Published file inventory. MANIFEST.json excludes itself and .git internals.",
-  "model_count": 17,
-  "new_models": 15,
+  "model_count": 11,
+  "new_models": 9,
   "files": {
     ".gitattributes": {
       "bytes": 158,
@@ -72,8 +72,8 @@
       "sha256": "719f6fc82b84f6f39bc9f661a07b92e164cc13180e2d83c0eee6f65fe67b1722"
     },
     "README.md": {
-      "bytes": 8294,
-      "sha256": "12dd9dd48db306232ad110f9c42a553e4f2826d2512c4547c7017047c31a2999"
+      "bytes": 6344,
+      "sha256": "2695e18da7e186a7be872568a76f4b865a36232987133cc66362faa3e7af5b85"
     },
     "scenes/alley-railing/layers/01_浅灰底色.png": {
       "bytes": 21241,
@@ -311,178 +311,6 @@
       "bytes": 527928,
       "sha256": "a6b930a7c2c1c3507e82caef48e49093576431c3ff609b9e956902e58af53103"
     },
-    "scenes/red-moon-flat/layers/01_灰紫底色.png": {
-      "bytes": 2190587,
-      "sha256": "b4a7b4b02942dc51f6c45a1c157b9f01f96b5927610271114c57ce1f2596ad90"
-    },
-    "scenes/red-moon-flat/layers/02_斜切空间.png": {
-      "bytes": 2344079,
-      "sha256": "0d90d4927b3781852835195294ae427aeb954e1ae33aa6a467b4d08eeafb10f4"
-    },
-    "scenes/red-moon-flat/layers/03_悬浮石台.png": {
-      "bytes": 1869864,
-      "sha256": "a82832b2bc8955d2ff8615a0e5644d1d383714e22476d1aa8075047edc716f9d"
-    },
-    "scenes/red-moon-flat/layers/04_红月光环.png": {
-      "bytes": 1963393,
-      "sha256": "dc1d285142a767c36e0841c4d68f2894735dcf9da7d90858b1516a9de3331fa5"
-    },
-    "scenes/red-moon-flat/layers/05_星形眼纹.png": {
-      "bytes": 1933992,
-      "sha256": "993b59958a210fa5a8a38be0e58693d1f232a91ebf3849935467582ebf541f85"
-    },
-    "scenes/red-moon-flat/preview.png": {
-      "bytes": 1719546,
-      "sha256": "74d2048bffa8c006de10fc9e7f40d9e18aa79779f1d9775fc48e5546dee1e5cd"
-    },
-    "scenes/red-moon-flat/README.md": {
-      "bytes": 1557,
-      "sha256": "c42a4fadfb4daada0275e55b706a2c97b98c6fb9587c7ba94b2e4cd23481079e"
-    },
-    "scenes/red-moon-flat/scene.blend": {
-      "bytes": 129056,
-      "sha256": "fb95bde4a77efc6a62629fc079e55b66420acdf21e7bbaa27d53593b4d3f3cb9"
-    },
-    "scenes/red-moon-halo/layers/01_观测室背景.png": {
-      "bytes": 4683417,
-      "sha256": "c52b5609a2b1a2ca373bd6845965695f4768b5fe6dd14fd86a50570663afa709"
-    },
-    "scenes/red-moon-halo/layers/02_角色红月光环.png": {
-      "bytes": 2206631,
-      "sha256": "ed526a4daa32d43d6ab03ac2d551a926199decbe5f0cbc7cf58de6cdcb502ef6"
-    },
-    "scenes/red-moon-halo/layers/03_光环眼纹.png": {
-      "bytes": 1817188,
-      "sha256": "312897aa672e0a62cb541030a1f9f7790ae065ff014f8c6eb6592422c85d5b68"
-    },
-    "scenes/red-moon-halo/preview.png": {
-      "bytes": 741109,
-      "sha256": "3f1a8c5c9405bc2cb3252175f8abde1056bf92f0ad3bb911c406cc263ca6650d"
-    },
-    "scenes/red-moon-halo/README.md": {
-      "bytes": 1344,
-      "sha256": "a1fc65781187b9f1af864833aec35d77f7be2ad5e7e451a50f4b6f8d0b5734fe"
-    },
-    "scenes/red-moon-halo/scene.blend": {
-      "bytes": 340538,
-      "sha256": "2c062b0a48e7670a4f8844ed2bd9a21a7cca8b3387bfc9cab448ec7a7d8287a0"
-    },
-    "scenes/red-moon-oblique/layers/01_观测室背景.png": {
-      "bytes": 4784256,
-      "sha256": "04e77094692c7210d06f9765ce4611df9714fbea2b8953ee072a98467db279ab"
-    },
-    "scenes/red-moon-oblique/layers/02_角色红月光环.png": {
-      "bytes": 2189548,
-      "sha256": "3a1bfedf42a3be2f8bf317757143e4189c583095bf30df6803cdc3d6ae2bf2d6"
-    },
-    "scenes/red-moon-oblique/layers/03_光环眼纹.png": {
-      "bytes": 1814580,
-      "sha256": "a5e67d60dcf8d65734d8b337062590ec4165831a9a6e921dc92efbd0c46537d1"
-    },
-    "scenes/red-moon-oblique/preview.png": {
-      "bytes": 754112,
-      "sha256": "c505de62aa8bd532e0df96b51aeb3932fae93aa5462026c091d6adaa277a2b49"
-    },
-    "scenes/red-moon-oblique/README.md": {
-      "bytes": 1350,
-      "sha256": "b9ff22ee7089aa1822d6727b8b126adc4598fc97435969f5a1c43cc838528739"
-    },
-    "scenes/red-moon-oblique/scene.blend": {
-      "bytes": 339764,
-      "sha256": "0268ae4d2b71ae6890bfc29ce05c20d7d166ea5d1b8cb0f6478d193700a47da3"
-    },
-    "scenes/red-moon-observatory/layers/01_完整红月夜空.png": {
-      "bytes": 3865554,
-      "sha256": "2d779dda78362a33880cc9aa03d2f251e5d30b7c62e6bb25818a59de5cc235c9"
-    },
-    "scenes/red-moon-observatory/layers/02_观测室.png": {
-      "bytes": 4448197,
-      "sha256": "8e05a657166c5d2d3d64439776b44f690cb261f596025f7b255b7ffdf3a69add"
-    },
-    "scenes/red-moon-observatory/layers/03_站位石台.png": {
-      "bytes": 1955942,
-      "sha256": "0568e97c4bf0d56446bf1da92cca4b0b58e1fa063202d6532e47110658f4e077"
-    },
-    "scenes/red-moon-observatory/layers/04_眼纹星轨.png": {
-      "bytes": 1789842,
-      "sha256": "d84ee2196eefa088182eed69d2e0dd8cab35c5997354e44308d65270a92222e2"
-    },
-    "scenes/red-moon-observatory/preview.png": {
-      "bytes": 4794760,
-      "sha256": "0c98396b00d7ee8cd97e66814ee4d6c732e178d45c31c2f38ffa076853ec4509"
-    },
-    "scenes/red-moon-observatory/README.md": {
-      "bytes": 1399,
-      "sha256": "296d6af4edcd64ab4447592b3b75239e45d5681ba3d58d0534a21134b96e8601"
-    },
-    "scenes/red-moon-observatory/scene.blend": {
-      "bytes": 343081,
-      "sha256": "17046c52f0a501a5216aecdc1c6dae55c33d2f68ca1cc41697010aa02f565eb6"
-    },
-    "scenes/red-moon-soft-ink/layers/01_完整背景.png": {
-      "bytes": 4293804,
-      "sha256": "2f7059c96bb7dd9c044887e7453e1438de5772694376403638da6be4fd031c22"
-    },
-    "scenes/red-moon-soft-ink/layers/02_石台投影.png": {
-      "bytes": 1987608,
-      "sha256": "4167fa752d23660bd1c0301f815a02d6501ed7cb99a57ac5d7a7edf46b9ee78f"
-    },
-    "scenes/red-moon-soft-ink/layers/03_完整石台.png": {
-      "bytes": 2055346,
-      "sha256": "f983192e598bbfcf78bbb340402d8bb49e59ab083532faa9ca809bd32371e097"
-    },
-    "scenes/red-moon-soft-ink/layers/04_红月光环.png": {
-      "bytes": 2330699,
-      "sha256": "34a70624f78e8dd30bf6577a778ffabf463bacfdea57d9500b39c88e60e9a717"
-    },
-    "scenes/red-moon-soft-ink/layers/05_星形眼纹.png": {
-      "bytes": 1998318,
-      "sha256": "346d83a8f3f192b06523e1c299bce7e2b197efdad4211935422a732f0ba175c6"
-    },
-    "scenes/red-moon-soft-ink/preview.png": {
-      "bytes": 956109,
-      "sha256": "b5b5d508ecbb67da25576ff7f129804411fcbd9d11fe0c3224b2bff34cbf5c73"
-    },
-    "scenes/red-moon-soft-ink/README.md": {
-      "bytes": 1551,
-      "sha256": "a56384e9ad7b1101b81f55d69bb10b2923d47999a0eee114fab12d5110fa577f"
-    },
-    "scenes/red-moon-soft-ink/scene.blend": {
-      "bytes": 627597,
-      "sha256": "9aa5a9fc6d89a5c97c2823488f31ae695f1de87f285023387e4592791115fe2d"
-    },
-    "scenes/red-moon-staging/layers/01_完整房间.png": {
-      "bytes": 4167572,
-      "sha256": "d1ece273492f88a94a89410cfc05268bee5ebf1152a249be697f81ee8b6b5e43"
-    },
-    "scenes/red-moon-staging/layers/02_石台投影.png": {
-      "bytes": 1992628,
-      "sha256": "990852cc2592fc383bc22716ee622b56db6c8aae657ea0b2496a0157cc905bad"
-    },
-    "scenes/red-moon-staging/layers/03_完整石台.png": {
-      "bytes": 2055505,
-      "sha256": "eb89ff84ced03d5b6cb2343d2f678a11324ec070bde5af90a5fcbb434902767b"
-    },
-    "scenes/red-moon-staging/layers/04_头后红月.png": {
-      "bytes": 2256832,
-      "sha256": "76cd40daf7dc070f99a4f9dcfea07147965ceeebd081670ea0214e706553e363"
-    },
-    "scenes/red-moon-staging/layers/05_光环纹饰.png": {
-      "bytes": 1927952,
-      "sha256": "326cc804c0a927481bbdc6a8ea0aaeae6be5450223d9303d038df144daf5e970"
-    },
-    "scenes/red-moon-staging/preview.png": {
-      "bytes": 3351692,
-      "sha256": "ece322118b23513479dc741c8bf69bcf7a3aea462c9e00b20a256f62782b6296"
-    },
-    "scenes/red-moon-staging/README.md": {
-      "bytes": 1620,
-      "sha256": "380494280503259d630e51e9a249ecf65186ea4f0b2f22ee2ff0110e0ba27fa4"
-    },
-    "scenes/red-moon-staging/scene.blend": {
-      "bytes": 616165,
-      "sha256": "84c7730d4d2dc6e922093b4cf39c6a506df2bf66e55bb83f29b209391046a4a2"
-    },
     "scenes/white-laboratory/layers/01_完整实验室背景.png": {
       "bytes": 2878467,
       "sha256": "b8f7ba30b3a42810e1605d157358ab2f50dda2f743a01d0297605c2e94cbbe91"
@@ -568,8 +396,8 @@
       "sha256": "c72107da1eb88b4e5595c75ffa5f9bb580d9c9f1ca531f5f89d6a3e9f08747f8"
     },
     "SCENES.json": {
-      "bytes": 10262,
-      "sha256": "f325de61d215502d709bd54b629fc9ae8fe578720a58ce9c2cba17dc3c55e44c"
+      "bytes": 6920,
+      "sha256": "d6d5d2e7230c28d01f621d7f6786e370d7b2aee4dd78487aaf53934908197c76"
     },
     "scripts/base_controls.py": {
       "bytes": 5622,
@@ -600,8 +428,8 @@
       "sha256": "4e54d84be939406fb15ce38e50343d3e32dac35e7f428373a8fe4a635d93b4a1"
     },
     "validation/collection-publication.json": {
-      "bytes": 32611,
-      "sha256": "9ecd60c7c735cd782b1a534cb9b46727b0bee30baf6875bff975fb14d12234e6"
+      "bytes": 21171,
+      "sha256": "aa4f05f794ada412fa2e9faf19b1da938f8a0d3fdb3852df0689fa7908ca7c80"
     },
     "validation/original_random_compositions.json": {
       "bytes": 27733,

@@ -34,3 +34,53 @@ Blender itself and its bundled brush libraries are not redistributed here.
 Opening the project requires a compatible Blender installation. Incidental
 references to Blender's built-in brush assets are unrelated to rendering this
 mesh scene.
+
+## Additional drawing-reference scenes
+
+All assets below retain CC0 1.0. Geometry and, where used, textures are embedded in the corresponding `.blend` files. Unused source libraries are not bundled.
+
+### Tiby Q版带骨骼人物
+
+- Author: PINKCANNON
+- Source: https://opengameart.org/content/tiby-3d-rigged-model
+- License: CC0 1.0 Universal
+- Used in: `chibi-rooftop`, `window-desk`, `gallery-candle`
+
+### Furniture Kit / Furniture Pack 1.0
+
+- Author: Kenney
+- Source: https://kenney.nl/assets/furniture-kit
+- License: CC0 1.0 Universal
+- Used in: `window-desk`, `gallery-candle`, `dot-computer-room`, `alley-railing`
+
+### Fancy Picture Frame 01
+
+- Author: Rico Cilliers / Rob Tuytel
+- Source: https://polyhaven.com/a/fancy_picture_frame_01
+- License: CC0 1.0 Universal
+- Used in: `gallery-candle`
+
+### Wooden Candlestick
+
+- Author: Josh Dean
+- Source: https://polyhaven.com/a/wooden_candlestick
+- License: CC0 1.0 Universal
+- Used in: `gallery-candle`
+
+### Street Lamp 01
+
+- Author: Josh Dean
+- Source: https://polyhaven.com/a/street_lamp_01
+- License: CC0 1.0 Universal
+- Used in: `haru-street`
+
+### Food Kit 2.0
+
+- Author: Kenney
+- Source: https://kenney.nl/assets/food-kit
+- License: CC0 1.0 Universal
+- Used in: `night-convenience-store`
+
+The Tiby mesh is posed using its original rig and assigned neutral materials. Furniture and props are repositioned, resized or recolored. Kenney wall pieces are also used as scaled building blocks in the railing scene. Poly Haven assets include geometry and packed source textures; credits are retained: Powered by Poly Haven.
+
+Local publisher license files for the Kenney assets are retained under [licenses/asset-evidence](licenses/asset-evidence). Other asset credits follow the source records supplied with the original scene deliveries. This release does not redistribute reference illustrations or character sheets.

@@ -1,0 +1,1308 @@
+{
+  "models": [
+    {
+      "scene": "chibi-rooftop",
+      "model": "scenes/chibi-rooftop/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 965,
+      "mesh_count": 960,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "正方形绘画相机",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "window-desk",
+      "model": "scenes/window-desk/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 29,
+      "mesh_count": 21,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "正方形俯视相机",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "gallery-candle",
+      "model": "scenes/gallery-candle/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 20,
+      "mesh_count": 15,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "草图主视角",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [
+        {
+          "name": "fancy_picture_frame_01_canvas_diff.png",
+          "packed": true
+        },
+        {
+          "name": "fancy_picture_frame_01_canvas_nor_gl.png",
+          "packed": true
+        },
+        {
+          "name": "fancy_picture_frame_01_canvas_rough.png",
+          "packed": true
+        },
+        {
+          "name": "fancy_picture_frame_01_diff.png",
+          "packed": true
+        },
+        {
+          "name": "fancy_picture_frame_01_nor_gl.png",
+          "packed": true
+        },
+        {
+          "name": "fancy_picture_frame_01_rough.png",
+          "packed": true
+        },
+        {
+          "name": "wooden_candlestick_diff.png",
+          "packed": true
+        },
+        {
+          "name": "wooden_candlestick_disp.png",
+          "packed": true
+        },
+        {
+          "name": "wooden_candlestick_nor_gl.png",
+          "packed": true
+        },
+        {
+          "name": "wooden_candlestick_rough.png",
+          "packed": true
+        },
+        {
+          "name": "wooden_candlestick_sss.png",
+          "packed": true
+        }
+      ],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 40,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "dot-computer-room",
+      "model": "scenes/dot-computer-room/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 16,
+      "mesh_count": 12,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "你看向Dot的方向",
+          "resolution": [
+            768,
+            768
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "alley-railing",
+      "model": "scenes/alley-railing/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 56,
+      "mesh_count": 54,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "草图对应镜头",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "white-laboratory",
+      "model": "scenes/white-laboratory/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 76,
+      "mesh_count": 72,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "草图俯视构图",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "night-rooftop-city",
+      "model": "scenes/night-rooftop-city/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 57,
+      "mesh_count": 52,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "角色插画构图",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "red-moon-observatory",
+      "model": "scenes/red-moon-observatory/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 181,
+      "mesh_count": 53,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "正方形｜角色合成镜头",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "red-moon-halo",
+      "model": "scenes/red-moon-halo/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 184,
+      "mesh_count": 56,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "正方形｜角色合成镜头",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "red-moon-oblique",
+      "model": "scenes/red-moon-oblique/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 184,
+      "mesh_count": 56,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "方形｜左前微俯视",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "red-moon-flat",
+      "model": "scenes/red-moon-flat/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 78,
+      "mesh_count": 48,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "方形构图｜斜俯视 2.5D",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "red-moon-soft-ink",
+      "model": "scenes/red-moon-soft-ink/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 50,
+      "mesh_count": 18,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "方形构图｜斜俯视 2.5D",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "red-moon-staging",
+      "model": "scenes/red-moon-staging/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 35,
+      "mesh_count": 10,
+      "scenes": [
+        {
+          "name": "Scene",
+          "camera": "方形构图｜斜俯视 2.5D",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [],
+      "private_references_removed": [
+        "private character reference collection",
+        "private reference image"
+      ],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 1,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "haru-street",
+      "model": "scenes/haru-street/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 4,
+      "object_count": 2432,
+      "mesh_count": 567,
+      "scenes": [
+        {
+          "name": "01 白模",
+          "camera": "01 白模::俯视街景主相机",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "02 阴天冷灰",
+          "camera": "俯视街景主相机",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "03 傍晚暖光",
+          "camera": "03 傍晚暖光::俯视街景主相机",
+          "resolution": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "04 蓝绿夜景",
+          "camera": "04 蓝绿夜景::俯视街景主相机",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [
+        {
+          "name": "street_lamp_01_diff",
+          "packed": true
+        },
+        {
+          "name": "street_lamp_01_metal-street_lamp_01_rough",
+          "packed": true
+        },
+        {
+          "name": "street_lamp_01_nor_gl",
+          "packed": true
+        }
+      ],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 6,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    },
+    {
+      "scene": "night-convenience-store",
+      "model": "scenes/night-convenience-store/scene.blend",
+      "blender_version": "4.4.1",
+      "reopened_successfully": true,
+      "scene_count": 1,
+      "object_count": 547,
+      "mesh_count": 402,
+      "scenes": [
+        {
+          "name": "便利店｜夜景主镜头",
+          "camera": "主镜头｜左前方透视",
+          "resolution": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "external_libraries": 0,
+      "file_images": [
+        {
+          "name": "colormap",
+          "packed": true
+        }
+      ],
+      "private_references_removed": [],
+      "rendered_during_publication": false,
+      "private_path_metadata_cleaned": true,
+      "fixed_size_metadata_fields_changed": 2,
+      "block_offsets_preserved": true,
+      "zstd_round_trip_verified": true,
+      "reopened_after_metadata_cleanup": true,
+      "packed_textures_decoded_successfully": true
+    }
+  ],
+  "new_model_count": 15,
+  "rendered_during_publication": false,
+  "png_checks": [
+    {
+      "file": "scenes/chibi-rooftop/preview.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-rooftop-city/preview.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-flat/preview.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-halo/preview.png",
+      "size": [
+        760,
+        760
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-oblique/preview.png",
+      "size": [
+        760,
+        760
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-observatory/preview.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-soft-ink/preview.png",
+      "size": [
+        900,
+        900
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-staging/preview.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/images/1_前侧方看整个房间.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/images/2_正前方看整个房间.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/images/3_人物画画的近景.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/images/4_手和桌面的特写.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/images/5_窗边和桌面的近景.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/images/6_主视角高清完整图.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/images/7_去掉窗外底色的透明整体图.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/layers/1_窗外底色.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/layers/2_地板墙壁和窗户.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/layers/3_桌椅书架和地毯.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/layers/4_纸笔台灯书籍和盆栽.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/window-desk/layers/5_Q版人物.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/white-laboratory/layers/01_完整实验室背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/white-laboratory/layers/02_完整实验台.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/white-laboratory/layers/03_人物站位.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-staging/layers/01_完整房间.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-staging/layers/02_石台投影.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-staging/layers/03_完整石台.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-staging/layers/04_头后红月.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-staging/layers/05_光环纹饰.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-soft-ink/layers/01_完整背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-soft-ink/layers/02_石台投影.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-soft-ink/layers/03_完整石台.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-soft-ink/layers/04_红月光环.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-soft-ink/layers/05_星形眼纹.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-observatory/layers/01_完整红月夜空.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-observatory/layers/02_观测室.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-observatory/layers/03_站位石台.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-observatory/layers/04_眼纹星轨.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-oblique/layers/01_观测室背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-oblique/layers/02_角色红月光环.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-oblique/layers/03_光环眼纹.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-halo/layers/01_观测室背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-halo/layers/02_角色红月光环.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-halo/layers/03_光环眼纹.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-flat/layers/01_灰紫底色.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-flat/layers/02_斜切空间.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-flat/layers/03_悬浮石台.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-flat/layers/04_红月光环.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/red-moon-flat/layers/05_星形眼纹.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-rooftop-city/layers/02_完整城市.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-rooftop-city/layers/03_透明天台坐沿.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-convenience-store/images/01_便利店夜景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-convenience-store/images/02_同机位白模.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-convenience-store/layers/01_完整店面与街道.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-convenience-store/layers/02_门前设施.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/night-convenience-store/layers/03_电线和树叶.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/images/01_白模.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/images/02_阴天冷灰.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/images/03_傍晚暖光.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/images/04_蓝绿夜景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/layers/02_阴天冷灰_人物占位透明层.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/layers/02_阴天冷灰_纯背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/layers/03_傍晚暖光_人物占位透明层.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/layers/03_傍晚暖光_纯背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/layers/04_蓝绿夜景_人物占位透明层.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/haru-street/layers/04_蓝绿夜景_纯背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/images/1_草图构图_高清完整图.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/images/2_人物与烛台_透明图.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/images/3_手势与烛台_特写.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/images/4_烛光与相框_近景.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/layers/1_墙面与墙裙.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/layers/2_复古相框.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/layers/3_Q版人物.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/gallery-candle/layers/4_烛台与烛火.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/dot-computer-room/layers/01_夜色底色.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/dot-computer-room/layers/02_完整房间背景.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/dot-computer-room/layers/03_完整桌子.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/dot-computer-room/layers/04_完整黑色电脑.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/chibi-rooftop/layers/01_天空.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/chibi-rooftop/layers/02_远景城市.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/chibi-rooftop/layers/03_近景屋顶.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/chibi-rooftop/layers/04_人物接触阴影.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/chibi-rooftop/layers/05_人物白模.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/alley-railing/layers/01_浅灰底色.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/alley-railing/layers/02_完整背景建筑.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/alley-railing/layers/03_完整平台.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    },
+    {
+      "file": "scenes/alley-railing/layers/04_完整栏杆.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "alpha_channel": true,
+      "crc_and_pixel_stream_valid": true
+    }
+  ],
+  "jpeg_previews_copied_without_modification": true
+}

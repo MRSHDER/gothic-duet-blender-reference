@@ -1,8 +1,11 @@
 {
+  "description": "Published file inventory. MANIFEST.json excludes itself and .git internals.",
+  "model_count": 17,
+  "new_models": 15,
   "files": {
     ".gitattributes": {
-      "bytes": 112,
-      "sha256": "81ca0af441211ba06c31259941dc29365a58459fe4e1e91a58092b2cfe47c05f"
+      "bytes": 158,
+      "sha256": "f955ae026fc2a03488a8676e003639ff8fdf607619191c667c0eee093423df27"
     },
     ".gitignore": {
       "bytes": 85,
@@ -20,6 +23,10 @@
       "bytes": 10010251,
       "sha256": "2576281e0c59c5ef228ee25c848f1e39c71d15c49f570e1f46ee274bc9692d32"
     },
+    "GOTHIC_DUET.md": {
+      "bytes": 4613,
+      "sha256": "493b4a9f965a4001ffdadbe9e7d88f48ffe02daa3edb674a17d9843069b09a1d"
+    },
     "inspiration_controls.py": {
       "bytes": 9495,
       "sha256": "b3e488a11416444db7065ce1bccb8b229a6e1d210d80da9a1f73ec66859c7502"
@@ -29,8 +36,16 @@
       "sha256": "5364e033b636c6db91ddc870c78aa070db6f94e89a35a3e9fe5e93f599a5c37f"
     },
     "LICENSE-ASSETS.md": {
-      "bytes": 1055,
-      "sha256": "f0ecb456b504182fd9a6dd27933f183cf4158b0828b5a52d69730d08dd1f5a06"
+      "bytes": 1639,
+      "sha256": "a03be031a2cce2dc979c3dcc0653680b0ae7f550e829afa430b93b1274ce272a"
+    },
+    "licenses/asset-evidence/Kenney-Food-Kit-CC0.txt": {
+      "bytes": 684,
+      "sha256": "60bfec302d676181dff5b9bc6138f8316458b0aade3f198e02c22ae7e7006684"
+    },
+    "licenses/asset-evidence/Kenney-Furniture-CC0.txt": {
+      "bytes": 554,
+      "sha256": "90052fb9370fb4f4afdd0e1b06535ba66efdb52f9b51814d08e18e67a2e3f236"
     },
     "licenses/CC-BY-4.0.txt": {
       "bytes": 18657,
@@ -57,8 +72,504 @@
       "sha256": "719f6fc82b84f6f39bc9f661a07b92e164cc13180e2d83c0eee6f65fe67b1722"
     },
     "README.md": {
-      "bytes": 4613,
-      "sha256": "493b4a9f965a4001ffdadbe9e7d88f48ffe02daa3edb674a17d9843069b09a1d"
+      "bytes": 8294,
+      "sha256": "12dd9dd48db306232ad110f9c42a553e4f2826d2512c4547c7017047c31a2999"
+    },
+    "scenes/alley-railing/layers/01_浅灰底色.png": {
+      "bytes": 21241,
+      "sha256": "7eeb51d6c1ed8fe7cbbf338b03e552fd92d7678acedc24b8f10cf8446562dbec"
+    },
+    "scenes/alley-railing/layers/02_完整背景建筑.png": {
+      "bytes": 3548203,
+      "sha256": "d92b06d39aacdc268e733d7e6f0076f918d0b504a41e3d868e26a1f1599a36e8"
+    },
+    "scenes/alley-railing/layers/03_完整平台.png": {
+      "bytes": 1920832,
+      "sha256": "7cc1715eebc9148a87a8f9b1382589433e12f6c2185fced542c453f7a17c13e6"
+    },
+    "scenes/alley-railing/layers/04_完整栏杆.png": {
+      "bytes": 2054428,
+      "sha256": "9d39196588d581ca41188dde0681af54e620538b018f8c047bf188649d993c62"
+    },
+    "scenes/alley-railing/preview.jpg": {
+      "bytes": 239856,
+      "sha256": "2756855f27755f7e5cffbd77758a9bfcb41d03eeb8adc227bc0dddf86191c8c7"
+    },
+    "scenes/alley-railing/README.md": {
+      "bytes": 1582,
+      "sha256": "f7f0f1d10d0b056fec6d7db5d8208a940347cfb097c12dceeaa9185ba753e8d6"
+    },
+    "scenes/alley-railing/scene.blend": {
+      "bytes": 96799,
+      "sha256": "14bad3abb3d69e752e32f0dd4637552bc4bf1bca8bce461868368c1a6f8072e9"
+    },
+    "scenes/chibi-rooftop/layers/01_天空.png": {
+      "bytes": 84289,
+      "sha256": "fdd1bcbe24948d1240c6170ab32895aeab7bbba0727b3cf18c820f3036e48bbb"
+    },
+    "scenes/chibi-rooftop/layers/02_远景城市.png": {
+      "bytes": 752289,
+      "sha256": "6833172ee396d3aa648ce62e933c7a155336c705c4246772f4c4becc3d4880e8"
+    },
+    "scenes/chibi-rooftop/layers/03_近景屋顶.png": {
+      "bytes": 1511185,
+      "sha256": "d6e6e38be64cf2049cb1ccfe33b2dc885b870e97130cd84fb131752e2e9d992a"
+    },
+    "scenes/chibi-rooftop/layers/04_人物接触阴影.png": {
+      "bytes": 204457,
+      "sha256": "f0c4c48b89fdbff3cdaad3fc0aaa9aac014423e4e49aa291fef70625fa6e7a74"
+    },
+    "scenes/chibi-rooftop/layers/05_人物白模.png": {
+      "bytes": 304641,
+      "sha256": "e820c9acb5c7b8fc414f61db33e7efb62ec49e124da9a9b75f37964a34222295"
+    },
+    "scenes/chibi-rooftop/preview.png": {
+      "bytes": 1716814,
+      "sha256": "839e70adf58da1fa077738332c0fa884579a57679b79abd23cf684fc78129aff"
+    },
+    "scenes/chibi-rooftop/README.md": {
+      "bytes": 1662,
+      "sha256": "55bfbe0e29e9f7957a2db03dc35b42bda235923ef0e9209c2bdfb9f30ce20898"
+    },
+    "scenes/chibi-rooftop/scene.blend": {
+      "bytes": 312188,
+      "sha256": "3f3137f6f3b41fda83b38654398812c6170a40550bf3ce4c712aef950c7274fd"
+    },
+    "scenes/dot-computer-room/layers/01_夜色底色.png": {
+      "bytes": 21244,
+      "sha256": "405bf4e32e1b37dbb051d7bd08c6f21809e6c716d19ebd3e47105dc3c3b6e536"
+    },
+    "scenes/dot-computer-room/layers/02_完整房间背景.png": {
+      "bytes": 3218023,
+      "sha256": "13c2ccedc1877d30f1a926e7eea355de899807b162c67dddb9d252584229e203"
+    },
+    "scenes/dot-computer-room/layers/03_完整桌子.png": {
+      "bytes": 2045057,
+      "sha256": "f276e6b3e4e66c68a80c097f0168d26d591f97038d1cf1521b6759f83b506735"
+    },
+    "scenes/dot-computer-room/layers/04_完整黑色电脑.png": {
+      "bytes": 1808820,
+      "sha256": "6ffa9795ab6872e9fa0412237cdad7856b8cb3faa85d1188494809c511c37daf"
+    },
+    "scenes/dot-computer-room/preview.jpg": {
+      "bytes": 42200,
+      "sha256": "a6c918fca8c47f49acd9aedc2eb1e5bf3cc6200ac860e63fa3230ee9dd0355ac"
+    },
+    "scenes/dot-computer-room/README.md": {
+      "bytes": 1675,
+      "sha256": "672a9919d0ad5d9f94fb8c964573b6237bfb058913200a7abc948f8441408867"
+    },
+    "scenes/dot-computer-room/scene.blend": {
+      "bytes": 121455,
+      "sha256": "ea936cb3d1a7f182901b7702337b362e7f56a92c42968cc34bf6e6ac0d8382c5"
+    },
+    "scenes/gallery-candle/images/1_草图构图_高清完整图.png": {
+      "bytes": 2615099,
+      "sha256": "431bd5b602fee214605b969f7c7da023b26cf5f1367631e2a8b54c82315116ae"
+    },
+    "scenes/gallery-candle/images/2_人物与烛台_透明图.png": {
+      "bytes": 728574,
+      "sha256": "3ff7814a78e68436be426e0d8fd89e9ae1fa2506498af9b994bed93acf8d9830"
+    },
+    "scenes/gallery-candle/images/3_手势与烛台_特写.png": {
+      "bytes": 770087,
+      "sha256": "329fb26f5299ecb673e5068f0a64d9db09808691334a5831e47161314d41b740"
+    },
+    "scenes/gallery-candle/images/4_烛光与相框_近景.png": {
+      "bytes": 807487,
+      "sha256": "fb1f14c9f995e69779aa4bc2af9d6895f54ebbafd4cc35c7f7c4294fab05706b"
+    },
+    "scenes/gallery-candle/layers/1_墙面与墙裙.png": {
+      "bytes": 1260293,
+      "sha256": "0d4b159309741e298f3413716d51f243ad46062630ffd19c426ae6b3255cfeae"
+    },
+    "scenes/gallery-candle/layers/2_复古相框.png": {
+      "bytes": 1065487,
+      "sha256": "27bfe7ae1472eb2b268624e5153803a2c97c876401e082ea58827de51998f4c5"
+    },
+    "scenes/gallery-candle/layers/3_Q版人物.png": {
+      "bytes": 609445,
+      "sha256": "097d20a930e952a08a606c50473459fded4d76799784abce1fe7adabc0e3f296"
+    },
+    "scenes/gallery-candle/layers/4_烛台与烛火.png": {
+      "bytes": 210992,
+      "sha256": "6fcf8bd151d50c48deb833f1a2081bff3d054a4e8244e4644a493480d6cd3403"
+    },
+    "scenes/gallery-candle/preview.jpg": {
+      "bytes": 109639,
+      "sha256": "39edbe28b2f58675a76bacbf51921dc1c91db43607e29a5eac16d42cca94e0b9"
+    },
+    "scenes/gallery-candle/README.md": {
+      "bytes": 1950,
+      "sha256": "ad12ba508cafd8835007dcd7fd7b04826137a753563570e0c8f979ca03dca83c"
+    },
+    "scenes/gallery-candle/scene.blend": {
+      "bytes": 7850128,
+      "sha256": "be1667cfea5d62c4970dce4608cb73e99cdc5a434b81369b519f749850f25bab"
+    },
+    "scenes/haru-street/images/01_白模.png": {
+      "bytes": 3355102,
+      "sha256": "b154958ad4477769d310365c96e90a00951a041849239ca90c5a665f4148dcbd"
+    },
+    "scenes/haru-street/images/02_阴天冷灰.png": {
+      "bytes": 4070574,
+      "sha256": "192250974c08943a3de2434c6855796f71527ebabdf3efd46bb5a12e8d54aaef"
+    },
+    "scenes/haru-street/images/03_傍晚暖光.png": {
+      "bytes": 4032051,
+      "sha256": "60219037e274f1a52328da1d367132fcebba7d4c932ee9aca9054018e49315e2"
+    },
+    "scenes/haru-street/images/04_蓝绿夜景.png": {
+      "bytes": 4258076,
+      "sha256": "7fc3fe5b704fce56d3635dfa79abddcb73bb5f576a152f65d338984bc7be6170"
+    },
+    "scenes/haru-street/layers/02_阴天冷灰_人物占位透明层.png": {
+      "bytes": 114567,
+      "sha256": "dd0127892b26155a5e86bedf8e813727fd6c7b8a6f1a8be328a7d4961f1af209"
+    },
+    "scenes/haru-street/layers/02_阴天冷灰_纯背景.png": {
+      "bytes": 5135276,
+      "sha256": "1a4e97755a8fe83f9831f1d4b25608c34d12d10deb39282d377b9143a8aaba6d"
+    },
+    "scenes/haru-street/layers/03_傍晚暖光_人物占位透明层.png": {
+      "bytes": 113792,
+      "sha256": "baeda4ff72f44707dc70e3a6e525a6ea0c0f3ba48199c54912c7eacecdf1e01a"
+    },
+    "scenes/haru-street/layers/03_傍晚暖光_纯背景.png": {
+      "bytes": 5086424,
+      "sha256": "ffed2d714e6fe3ded743c3cc6a3db81d4bf068ad8938eb8b1273048fc8d2b473"
+    },
+    "scenes/haru-street/layers/04_蓝绿夜景_人物占位透明层.png": {
+      "bytes": 116435,
+      "sha256": "28c82dbd59920be272fa6700634b5e9d94c6cccc0d94c2f5a14bf7b6a9dd5740"
+    },
+    "scenes/haru-street/layers/04_蓝绿夜景_纯背景.png": {
+      "bytes": 5317086,
+      "sha256": "fa8734997d706fa70299894cfe9d449f22882be59f72ebc07de9503778128a8e"
+    },
+    "scenes/haru-street/preview.jpg": {
+      "bytes": 586689,
+      "sha256": "1754bba1d27c9a3bd9119f02675e4b0f7f1ce4255d5cde9d05369f2f1fe83c27"
+    },
+    "scenes/haru-street/README.md": {
+      "bytes": 1934,
+      "sha256": "db0d6bb9f6db5728e7f6a9d048fa2ca6ee1d46bc62581cbaa254684cf109d8cc"
+    },
+    "scenes/haru-street/scene.blend": {
+      "bytes": 2716526,
+      "sha256": "476e8a8d6d09848e318127c5bea3131575891a4f21d79274897c93582a35f437"
+    },
+    "scenes/night-convenience-store/images/01_便利店夜景.png": {
+      "bytes": 5274362,
+      "sha256": "e0890bcad9020e0d275c1c6c66ab2f82fb3339fe72dc4343b23a46079dbfcbe3"
+    },
+    "scenes/night-convenience-store/images/02_同机位白模.png": {
+      "bytes": 4497071,
+      "sha256": "a7bb48622019c62d7a68b2cbd5e6b1afeff1fbe32bf95bd503c11a098fe575c4"
+    },
+    "scenes/night-convenience-store/layers/01_完整店面与街道.png": {
+      "bytes": 5174946,
+      "sha256": "4e1a59fd330562a68d3766bd5eaca2e93dbb833d8ada91fa419d30ea5c0a6c6b"
+    },
+    "scenes/night-convenience-store/layers/02_门前设施.png": {
+      "bytes": 1940610,
+      "sha256": "3bd21f036c74b8b7664ce462f85060d4e191cbd193c554e633965ec320e18619"
+    },
+    "scenes/night-convenience-store/layers/03_电线和树叶.png": {
+      "bytes": 2115735,
+      "sha256": "6e81cbd83a04e1323420b5d029e3a54d7a365f9ea47bd9931b20b92f4cb6c22c"
+    },
+    "scenes/night-convenience-store/preview.jpg": {
+      "bytes": 349997,
+      "sha256": "ed8a01f6030c867dc5c250e166ce5f86d547357718929074df8b6ff22e8d0266"
+    },
+    "scenes/night-convenience-store/README.md": {
+      "bytes": 1600,
+      "sha256": "2dd57cce306ad09dd3c792cc8c02878964645ee6cd27a3900c13fe0d9efc3e96"
+    },
+    "scenes/night-convenience-store/scene.blend": {
+      "bytes": 233487,
+      "sha256": "120516137fe199c86924f90c6aea9ad95842b723611c690600fda8012644ebb9"
+    },
+    "scenes/night-rooftop-city/layers/02_完整城市.png": {
+      "bytes": 4865286,
+      "sha256": "f60d993b81a35d717203a58771f25b193d6871f8dfb28e6e7f4fabbe48aaf330"
+    },
+    "scenes/night-rooftop-city/layers/03_透明天台坐沿.png": {
+      "bytes": 2737252,
+      "sha256": "d6b8525571ce91e1bcdabac8a183d5127880623eb177d33f7dbcfd8a2026d367"
+    },
+    "scenes/night-rooftop-city/preview.png": {
+      "bytes": 4884611,
+      "sha256": "cf678b0aee4198bf4adff477a227a79da5b25dfa08d7737bfc8651388ef160ea"
+    },
+    "scenes/night-rooftop-city/README.md": {
+      "bytes": 1437,
+      "sha256": "018c48a629c58669dc8cdab74342b2c9eba123b0038ade8c06a239bc7e5b1cdd"
+    },
+    "scenes/night-rooftop-city/scene.blend": {
+      "bytes": 527928,
+      "sha256": "a6b930a7c2c1c3507e82caef48e49093576431c3ff609b9e956902e58af53103"
+    },
+    "scenes/red-moon-flat/layers/01_灰紫底色.png": {
+      "bytes": 2190587,
+      "sha256": "b4a7b4b02942dc51f6c45a1c157b9f01f96b5927610271114c57ce1f2596ad90"
+    },
+    "scenes/red-moon-flat/layers/02_斜切空间.png": {
+      "bytes": 2344079,
+      "sha256": "0d90d4927b3781852835195294ae427aeb954e1ae33aa6a467b4d08eeafb10f4"
+    },
+    "scenes/red-moon-flat/layers/03_悬浮石台.png": {
+      "bytes": 1869864,
+      "sha256": "a82832b2bc8955d2ff8615a0e5644d1d383714e22476d1aa8075047edc716f9d"
+    },
+    "scenes/red-moon-flat/layers/04_红月光环.png": {
+      "bytes": 1963393,
+      "sha256": "dc1d285142a767c36e0841c4d68f2894735dcf9da7d90858b1516a9de3331fa5"
+    },
+    "scenes/red-moon-flat/layers/05_星形眼纹.png": {
+      "bytes": 1933992,
+      "sha256": "993b59958a210fa5a8a38be0e58693d1f232a91ebf3849935467582ebf541f85"
+    },
+    "scenes/red-moon-flat/preview.png": {
+      "bytes": 1719546,
+      "sha256": "74d2048bffa8c006de10fc9e7f40d9e18aa79779f1d9775fc48e5546dee1e5cd"
+    },
+    "scenes/red-moon-flat/README.md": {
+      "bytes": 1557,
+      "sha256": "c42a4fadfb4daada0275e55b706a2c97b98c6fb9587c7ba94b2e4cd23481079e"
+    },
+    "scenes/red-moon-flat/scene.blend": {
+      "bytes": 129056,
+      "sha256": "fb95bde4a77efc6a62629fc079e55b66420acdf21e7bbaa27d53593b4d3f3cb9"
+    },
+    "scenes/red-moon-halo/layers/01_观测室背景.png": {
+      "bytes": 4683417,
+      "sha256": "c52b5609a2b1a2ca373bd6845965695f4768b5fe6dd14fd86a50570663afa709"
+    },
+    "scenes/red-moon-halo/layers/02_角色红月光环.png": {
+      "bytes": 2206631,
+      "sha256": "ed526a4daa32d43d6ab03ac2d551a926199decbe5f0cbc7cf58de6cdcb502ef6"
+    },
+    "scenes/red-moon-halo/layers/03_光环眼纹.png": {
+      "bytes": 1817188,
+      "sha256": "312897aa672e0a62cb541030a1f9f7790ae065ff014f8c6eb6592422c85d5b68"
+    },
+    "scenes/red-moon-halo/preview.png": {
+      "bytes": 741109,
+      "sha256": "3f1a8c5c9405bc2cb3252175f8abde1056bf92f0ad3bb911c406cc263ca6650d"
+    },
+    "scenes/red-moon-halo/README.md": {
+      "bytes": 1344,
+      "sha256": "a1fc65781187b9f1af864833aec35d77f7be2ad5e7e451a50f4b6f8d0b5734fe"
+    },
+    "scenes/red-moon-halo/scene.blend": {
+      "bytes": 340538,
+      "sha256": "2c062b0a48e7670a4f8844ed2bd9a21a7cca8b3387bfc9cab448ec7a7d8287a0"
+    },
+    "scenes/red-moon-oblique/layers/01_观测室背景.png": {
+      "bytes": 4784256,
+      "sha256": "04e77094692c7210d06f9765ce4611df9714fbea2b8953ee072a98467db279ab"
+    },
+    "scenes/red-moon-oblique/layers/02_角色红月光环.png": {
+      "bytes": 2189548,
+      "sha256": "3a1bfedf42a3be2f8bf317757143e4189c583095bf30df6803cdc3d6ae2bf2d6"
+    },
+    "scenes/red-moon-oblique/layers/03_光环眼纹.png": {
+      "bytes": 1814580,
+      "sha256": "a5e67d60dcf8d65734d8b337062590ec4165831a9a6e921dc92efbd0c46537d1"
+    },
+    "scenes/red-moon-oblique/preview.png": {
+      "bytes": 754112,
+      "sha256": "c505de62aa8bd532e0df96b51aeb3932fae93aa5462026c091d6adaa277a2b49"
+    },
+    "scenes/red-moon-oblique/README.md": {
+      "bytes": 1350,
+      "sha256": "b9ff22ee7089aa1822d6727b8b126adc4598fc97435969f5a1c43cc838528739"
+    },
+    "scenes/red-moon-oblique/scene.blend": {
+      "bytes": 339764,
+      "sha256": "0268ae4d2b71ae6890bfc29ce05c20d7d166ea5d1b8cb0f6478d193700a47da3"
+    },
+    "scenes/red-moon-observatory/layers/01_完整红月夜空.png": {
+      "bytes": 3865554,
+      "sha256": "2d779dda78362a33880cc9aa03d2f251e5d30b7c62e6bb25818a59de5cc235c9"
+    },
+    "scenes/red-moon-observatory/layers/02_观测室.png": {
+      "bytes": 4448197,
+      "sha256": "8e05a657166c5d2d3d64439776b44f690cb261f596025f7b255b7ffdf3a69add"
+    },
+    "scenes/red-moon-observatory/layers/03_站位石台.png": {
+      "bytes": 1955942,
+      "sha256": "0568e97c4bf0d56446bf1da92cca4b0b58e1fa063202d6532e47110658f4e077"
+    },
+    "scenes/red-moon-observatory/layers/04_眼纹星轨.png": {
+      "bytes": 1789842,
+      "sha256": "d84ee2196eefa088182eed69d2e0dd8cab35c5997354e44308d65270a92222e2"
+    },
+    "scenes/red-moon-observatory/preview.png": {
+      "bytes": 4794760,
+      "sha256": "0c98396b00d7ee8cd97e66814ee4d6c732e178d45c31c2f38ffa076853ec4509"
+    },
+    "scenes/red-moon-observatory/README.md": {
+      "bytes": 1399,
+      "sha256": "296d6af4edcd64ab4447592b3b75239e45d5681ba3d58d0534a21134b96e8601"
+    },
+    "scenes/red-moon-observatory/scene.blend": {
+      "bytes": 343081,
+      "sha256": "17046c52f0a501a5216aecdc1c6dae55c33d2f68ca1cc41697010aa02f565eb6"
+    },
+    "scenes/red-moon-soft-ink/layers/01_完整背景.png": {
+      "bytes": 4293804,
+      "sha256": "2f7059c96bb7dd9c044887e7453e1438de5772694376403638da6be4fd031c22"
+    },
+    "scenes/red-moon-soft-ink/layers/02_石台投影.png": {
+      "bytes": 1987608,
+      "sha256": "4167fa752d23660bd1c0301f815a02d6501ed7cb99a57ac5d7a7edf46b9ee78f"
+    },
+    "scenes/red-moon-soft-ink/layers/03_完整石台.png": {
+      "bytes": 2055346,
+      "sha256": "f983192e598bbfcf78bbb340402d8bb49e59ab083532faa9ca809bd32371e097"
+    },
+    "scenes/red-moon-soft-ink/layers/04_红月光环.png": {
+      "bytes": 2330699,
+      "sha256": "34a70624f78e8dd30bf6577a778ffabf463bacfdea57d9500b39c88e60e9a717"
+    },
+    "scenes/red-moon-soft-ink/layers/05_星形眼纹.png": {
+      "bytes": 1998318,
+      "sha256": "346d83a8f3f192b06523e1c299bce7e2b197efdad4211935422a732f0ba175c6"
+    },
+    "scenes/red-moon-soft-ink/preview.png": {
+      "bytes": 956109,
+      "sha256": "b5b5d508ecbb67da25576ff7f129804411fcbd9d11fe0c3224b2bff34cbf5c73"
+    },
+    "scenes/red-moon-soft-ink/README.md": {
+      "bytes": 1551,
+      "sha256": "a56384e9ad7b1101b81f55d69bb10b2923d47999a0eee114fab12d5110fa577f"
+    },
+    "scenes/red-moon-soft-ink/scene.blend": {
+      "bytes": 627597,
+      "sha256": "9aa5a9fc6d89a5c97c2823488f31ae695f1de87f285023387e4592791115fe2d"
+    },
+    "scenes/red-moon-staging/layers/01_完整房间.png": {
+      "bytes": 4167572,
+      "sha256": "d1ece273492f88a94a89410cfc05268bee5ebf1152a249be697f81ee8b6b5e43"
+    },
+    "scenes/red-moon-staging/layers/02_石台投影.png": {
+      "bytes": 1992628,
+      "sha256": "990852cc2592fc383bc22716ee622b56db6c8aae657ea0b2496a0157cc905bad"
+    },
+    "scenes/red-moon-staging/layers/03_完整石台.png": {
+      "bytes": 2055505,
+      "sha256": "eb89ff84ced03d5b6cb2343d2f678a11324ec070bde5af90a5fcbb434902767b"
+    },
+    "scenes/red-moon-staging/layers/04_头后红月.png": {
+      "bytes": 2256832,
+      "sha256": "76cd40daf7dc070f99a4f9dcfea07147965ceeebd081670ea0214e706553e363"
+    },
+    "scenes/red-moon-staging/layers/05_光环纹饰.png": {
+      "bytes": 1927952,
+      "sha256": "326cc804c0a927481bbdc6a8ea0aaeae6be5450223d9303d038df144daf5e970"
+    },
+    "scenes/red-moon-staging/preview.png": {
+      "bytes": 3351692,
+      "sha256": "ece322118b23513479dc741c8bf69bcf7a3aea462c9e00b20a256f62782b6296"
+    },
+    "scenes/red-moon-staging/README.md": {
+      "bytes": 1620,
+      "sha256": "380494280503259d630e51e9a249ecf65186ea4f0b2f22ee2ff0110e0ba27fa4"
+    },
+    "scenes/red-moon-staging/scene.blend": {
+      "bytes": 616165,
+      "sha256": "84c7730d4d2dc6e922093b4cf39c6a506df2bf66e55bb83f29b209391046a4a2"
+    },
+    "scenes/white-laboratory/layers/01_完整实验室背景.png": {
+      "bytes": 2878467,
+      "sha256": "b8f7ba30b3a42810e1605d157358ab2f50dda2f743a01d0297605c2e94cbbe91"
+    },
+    "scenes/white-laboratory/layers/02_完整实验台.png": {
+      "bytes": 2284558,
+      "sha256": "75f2d890c85e6583b6948bfc2da2c23a9abc421e2c4a802b51a7c000f7a982ce"
+    },
+    "scenes/white-laboratory/layers/03_人物站位.png": {
+      "bytes": 2254780,
+      "sha256": "beaa050d41a1a79b7ef80efc548f1c7564f6471f7e183d708886dfc33b0a24d4"
+    },
+    "scenes/white-laboratory/preview.jpg": {
+      "bytes": 70444,
+      "sha256": "393768476cc73e87be460556eb99e91028b88025736e6567864cd4b3451ee898"
+    },
+    "scenes/white-laboratory/README.md": {
+      "bytes": 1457,
+      "sha256": "dda652907e4868077a0856949ac305e296e2c1c311cb1a83cdfa29de053047e3"
+    },
+    "scenes/white-laboratory/scene.blend": {
+      "bytes": 165058,
+      "sha256": "337187c2dd3356cd6af58d2d25929f63dc4e579125b69c8ad8c01a7d2baa0eb8"
+    },
+    "scenes/window-desk/images/1_前侧方看整个房间.png": {
+      "bytes": 419142,
+      "sha256": "83df61926a48313cf039ff9db551bc78be8f3a9460bafc8f1b5d9a153362e81f"
+    },
+    "scenes/window-desk/images/2_正前方看整个房间.png": {
+      "bytes": 340117,
+      "sha256": "1ba1f19194826234a29e193f02d597b80778cd3f3fc32d8096fdee1dbbbe54e9"
+    },
+    "scenes/window-desk/images/3_人物画画的近景.png": {
+      "bytes": 548221,
+      "sha256": "7110ba891459952901ad38695bbc2e01eff7c7be6f62da86c5833153511f136c"
+    },
+    "scenes/window-desk/images/4_手和桌面的特写.png": {
+      "bytes": 620750,
+      "sha256": "d9ac2da065bd7f7d361308be0fd5ab7cfc6915fada779af1e4977f3df9cbf861"
+    },
+    "scenes/window-desk/images/5_窗边和桌面的近景.png": {
+      "bytes": 666082,
+      "sha256": "efeab6537ec85f0da9e0c2399182006a210920275a2a817ba027279e07979cd3"
+    },
+    "scenes/window-desk/images/6_主视角高清完整图.png": {
+      "bytes": 1244838,
+      "sha256": "8c5cebaa445d13ebae045082817443bdf0069abe1fe5bbb14d38e0c1c7843294"
+    },
+    "scenes/window-desk/images/7_去掉窗外底色的透明整体图.png": {
+      "bytes": 1217407,
+      "sha256": "d481d9c7d48684770e0caf60201a32f4cae12c938ee5382aae75833b51f615e0"
+    },
+    "scenes/window-desk/layers/1_窗外底色.png": {
+      "bytes": 136501,
+      "sha256": "60d82cc5a06c8350b90fa118a06bf6eb7ef5bf86b4d18a8a1aef41b15817f59f"
+    },
+    "scenes/window-desk/layers/2_地板墙壁和窗户.png": {
+      "bytes": 818247,
+      "sha256": "83e2a8498ced90e27e623027ceff4bf8aa4bc9c2bb91800815d78d69f64a1369"
+    },
+    "scenes/window-desk/layers/3_桌椅书架和地毯.png": {
+      "bytes": 475972,
+      "sha256": "2a3fe670234ad9bc543cc3781d33a99682edd018833f37a1f1155de8d66c04d5"
+    },
+    "scenes/window-desk/layers/4_纸笔台灯书籍和盆栽.png": {
+      "bytes": 170978,
+      "sha256": "bf28a917bda7c618161c85f01053d1da726360babcc0583a4633531fc734f074"
+    },
+    "scenes/window-desk/layers/5_Q版人物.png": {
+      "bytes": 163224,
+      "sha256": "3978d393630c80843da23b175ff3dc36487f2c7042655841e17ccda523b670aa"
+    },
+    "scenes/window-desk/preview.jpg": {
+      "bytes": 224564,
+      "sha256": "5b18e118b9f84ec8a91108658b2b97e1aa7ce04e1fa4b1d84072b918c90c6ee5"
+    },
+    "scenes/window-desk/README.md": {
+      "bytes": 1805,
+      "sha256": "45c7a3f5671c8b9276fc0d0f17c667bfa5248cb964922082046e7cff5d6db6a5"
+    },
+    "scenes/window-desk/scene.blend": {
+      "bytes": 198033,
+      "sha256": "c72107da1eb88b4e5595c75ffa5f9bb580d9c9f1ca531f5f89d6a3e9f08747f8"
+    },
+    "SCENES.json": {
+      "bytes": 10262,
+      "sha256": "f325de61d215502d709bd54b629fc9ae8fe578720a58ce9c2cba17dc3c55e44c"
     },
     "scripts/base_controls.py": {
       "bytes": 5622,
@@ -80,9 +591,17 @@
       "bytes": 6770,
       "sha256": "1f35b3026d18b8b6cc776fa29c59b5bd93c9054b321b99cb64ef9917fd800b44"
     },
+    "scripts/verify_collection.py": {
+      "bytes": 723,
+      "sha256": "a9d881cf4860c2d6eed47c4629e41c2e60b3e3a3d4baa4aa30358a407817c30e"
+    },
     "THIRD_PARTY.md": {
-      "bytes": 1895,
-      "sha256": "ebee5c3beb2a6cc7aa1b83f254db6a75816f6ff002cbb68c3bccdf82aaffcef5"
+      "bytes": 3764,
+      "sha256": "4e54d84be939406fb15ce38e50343d3e32dac35e7f428373a8fe4a635d93b4a1"
+    },
+    "validation/collection-publication.json": {
+      "bytes": 32611,
+      "sha256": "9ecd60c7c735cd782b1a534cb9b46727b0bee30baf6875bff975fb14d12234e6"
     },
     "validation/original_random_compositions.json": {
       "bytes": 27733,
@@ -96,14 +615,5 @@
       "bytes": 1242,
       "sha256": "64d0753ce67d5acdf77b2959948e896b0704bbc26b7277d5156ac0446abb52e9"
     }
-  },
-  "python_syntax_checked": [
-    "inspiration_controls.py",
-    "scripts\\base_controls.py",
-    "scripts\\build_all.py",
-    "scripts\\build_base.py",
-    "scripts\\featured_pose.py",
-    "scripts\\upgrade_humans.py"
-  ],
-  "blender_rebuild_executed_during_packaging": false
+  }
 }

@@ -22,3 +22,9 @@ Official license: https://creativecommons.org/licenses/by/4.0/
 The human mesh, skeleton and supplied original GLB remain CC0. See
 [THIRD_PARTY.md](THIRD_PARTY.md). Python code is MIT licensed as stated in
 [LICENSE](LICENSE).
+
+## Drawing-reference collection additions
+
+The same CC BY 4.0 terms cover original contributions to the scenes under `scenes/`, including project-authored geometry, scene arrangements, lighting, poses, and rendered preview/layer images, to the extent MRSHDER holds rights in those contributions. Third-party CC0 assets keep their original license. Private character designs and reference drawings are excluded from this publication and this license.
+
+Suggested collection credit: **MRSHDER — Blender Drawing References**, with this repository URL and a description of any changes.

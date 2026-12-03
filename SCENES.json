@@ -1,0 +1,269 @@
+{
+  "scenes": [
+    {
+      "slug": "chibi-rooftop",
+      "title": "屋顶夜景 · Q版白模",
+      "description": "带骨骼的 Q 版白模坐在屋檐边，俯看远处城市。正方形、稍俯视构图，可调整坐姿、机位与灯光。",
+      "third": [
+        "tiby"
+      ],
+      "note": "人物使用原骨架 FK 坐姿，原 IK 约束保留但静音。单独导出的接触阴影可随人物调整；各组间接光可能与完整图略有差别。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_天空.png",
+        "02_远景城市.png",
+        "03_近景屋顶.png",
+        "04_人物接触阴影.png",
+        "05_人物白模.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "window-desk",
+      "title": "窗边书桌",
+      "description": "Q 版人物在窗边书桌画画，包含桌椅、书架、纸笔和房间，多角度及手部特写可供绘画参考。",
+      "third": [
+        "tiby",
+        "furniture"
+      ],
+      "note": "这套较早的 PNG 分层保留遮挡关系，隐藏人物不会补齐背后内容。若要移动物件，应在模型中调整后重新导出。",
+      "preview_name": "preview.jpg",
+      "layer_files": [
+        "1_窗外底色.png",
+        "2_地板墙壁和窗户.png",
+        "3_桌椅书架和地毯.png",
+        "4_纸笔台灯书籍和盆栽.png",
+        "5_Q版人物.png"
+      ],
+      "image_files": [
+        "1_前侧方看整个房间.png",
+        "2_正前方看整个房间.png",
+        "3_人物画画的近景.png",
+        "4_手和桌面的特写.png",
+        "5_窗边和桌面的近景.png",
+        "6_主视角高清完整图.png",
+        "7_去掉窗外底色的透明整体图.png"
+      ]
+    },
+    {
+      "slug": "gallery-candle",
+      "title": "相框墙与烛台",
+      "description": "偏西欧室内的相框墙，Q 版白模一手抬起、另一手持烛台。相框画芯留白，附人物手势和烛光近景。",
+      "third": [
+        "tiby",
+        "furniture",
+        "frame",
+        "candle"
+      ],
+      "note": "这套较早的 PNG 分层保留遮挡、投影与光照；不是补全背景后的可自由移动分层。人物为简化手型，没有手指级握持细节。",
+      "preview_name": "preview.jpg",
+      "layer_files": [
+        "1_墙面与墙裙.png",
+        "2_复古相框.png",
+        "3_Q版人物.png",
+        "4_烛台与烛火.png"
+      ],
+      "image_files": [
+        "1_草图构图_高清完整图.png",
+        "2_人物与烛台_透明图.png",
+        "3_手势与烛台_特写.png",
+        "4_烛光与相框_近景.png"
+      ]
+    },
+    {
+      "slug": "dot-computer-room",
+      "title": "Dot 的电脑房 · 夜间草模",
+      "description": "固定镜头的窗边电脑房：深棕桌面、黑色笔记本和蓝灰夜间环境。场景未加入人物，椅子和杂物在工程中隐藏。",
+      "third": [
+        "furniture"
+      ],
+      "note": "完整房间、桌子和电脑分别渲染，移除其他物件在本层留下的遮挡和投影。窗外尚未搭真实景物，笔记本为静态模型，未制作开合动作。",
+      "preview_name": "preview.jpg",
+      "layer_files": [
+        "01_夜色底色.png",
+        "02_完整房间背景.png",
+        "03_完整桌子.png",
+        "04_完整黑色电脑.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "alley-railing",
+      "title": "楼间栏杆 · 构图草模",
+      "description": "高楼之间的平台与栏杆，留空人物位置，用简单白模表达高低关系和透视。",
+      "third": [
+        "furniture"
+      ],
+      "note": "楼体复用 Kenney 的墙体模块，平台和栏杆为简单几何搭建；没有窗户、街道和外墙细节。背景、平台、栏杆分层完整。",
+      "preview_name": "preview.jpg",
+      "layer_files": [
+        "01_浅灰底色.png",
+        "02_完整背景建筑.png",
+        "03_完整平台.png",
+        "04_完整栏杆.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "white-laboratory",
+      "title": "白色实验室",
+      "description": "白色实验室的俯视构图，包含实验台与室内空间，人物只用球形头和简化身体表示站位。",
+      "third": [],
+      "note": "背景、实验台和人物占位分别导出。占位只用于透视和比例参考，不是成品人物。",
+      "preview_name": "preview.jpg",
+      "layer_files": [
+        "01_完整实验室背景.png",
+        "02_完整实验台.png",
+        "03_人物站位.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "night-rooftop-city",
+      "title": "天台夜景 · 冷暖光城市",
+      "description": "从高处俯瞰城市的夜景背景，冷青环境与局部暖光相对，前景留出可坐的天台边沿。",
+      "third": [],
+      "note": "纯背景没有人物。城市与坐沿分别完整导出；移动坐沿后，接触与光影关系仍需按新位置调整。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "02_完整城市.png",
+        "03_透明天台坐沿.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "red-moon-observatory",
+      "title": "红月观测室 · 初版",
+      "description": "红月、观测室建筑、站位石台和眼纹星轨构成的幻想空间。此版保留红月作为背景天体的最初方案。",
+      "third": [],
+      "note": "",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_完整红月夜空.png",
+        "02_观测室.png",
+        "03_站位石台.png",
+        "04_眼纹星轨.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "red-moon-halo",
+      "title": "红月观测室 · 角色光环版",
+      "description": "将红月调整为可放在角色身后的光环，单独保留红月、眼纹与观测室背景。",
+      "third": [],
+      "note": "",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_观测室背景.png",
+        "02_角色红月光环.png",
+        "03_光环眼纹.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "red-moon-oblique",
+      "title": "红月观测室 · 微俯视版",
+      "description": "光环方案的微俯视机位版本，强调石台和地面的透视关系，便于安排人物落脚位置。",
+      "third": [],
+      "note": "",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_观测室背景.png",
+        "02_角色红月光环.png",
+        "03_光环眼纹.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "red-moon-flat",
+      "title": "红月构成 · 平涂版",
+      "description": "紫黑、红与浅金的 2.5D 构成：斜切空间、悬浮石台、红月和星形眼纹。",
+      "third": [],
+      "note": "这是正交镜头的浅浮雕构成实验，主要服务固定画面。改变大角度视角时，需要重新安排平面元素。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_灰紫底色.png",
+        "02_斜切空间.png",
+        "03_悬浮石台.png",
+        "04_红月光环.png",
+        "05_星形眼纹.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "red-moon-soft-ink",
+      "title": "红月构成 · 柔光线稿版",
+      "description": "在构成空间中增加柔和明暗、厚度与细线，保留红月、石台和眼纹，作为更有体积感的版本。",
+      "third": [],
+      "note": "针对固定插画构图设计；石台与投影分层，需要一起调整位置。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_完整背景.png",
+        "02_石台投影.png",
+        "03_完整石台.png",
+        "04_红月光环.png",
+        "05_星形眼纹.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "red-moon-staging",
+      "title": "红月场景 · 人物摆位版",
+      "description": "连续墙面、真实地面与石台围出明确站位，把红月放到头部后方，右下留出尾巴或衣摆空间。",
+      "third": [],
+      "note": "公开工程只保留背景模型，移除了私人角色原图贴片及其图片数据。房间完整，石台与投影分开；未包含角色设计。",
+      "preview_name": "preview.png",
+      "layer_files": [
+        "01_完整房间.png",
+        "02_石台投影.png",
+        "03_完整石台.png",
+        "04_头后红月.png",
+        "05_光环纹饰.png"
+      ],
+      "image_files": []
+    },
+    {
+      "slug": "haru-street",
+      "title": "Haru 城市街景 · 四种方案",
+      "description": "俯视城市街景，使用圆球和方块表示人物站位。相同构图提供白模、阴天冷灰、傍晚暖光和蓝绿夜景四种方案。",
+      "third": [
+        "lamp"
+      ],
+      "note": "四种方案保存在同一个 Blender 工程的不同场景中。提供三种配色的纯背景与透明占位层，未包含角色设定图。",
+      "preview_name": "preview.jpg",
+      "layer_files": [
+        "02_阴天冷灰_人物占位透明层.png",
+        "02_阴天冷灰_纯背景.png",
+        "03_傍晚暖光_人物占位透明层.png",
+        "03_傍晚暖光_纯背景.png",
+        "04_蓝绿夜景_人物占位透明层.png",
+        "04_蓝绿夜景_纯背景.png"
+      ],
+      "image_files": [
+        "01_白模.png",
+        "02_阴天冷灰.png",
+        "03_傍晚暖光.png",
+        "04_蓝绿夜景.png"
+      ]
+    },
+    {
+      "slug": "night-convenience-store",
+      "title": "夜间便利店",
+      "description": "略带俯视与侧向透视的便利店：青色灯箱、左侧玻璃窗、右侧入口、货架商品、路牌、电线和树叶。附同机位白模和夜景图。",
+      "third": [
+        "food"
+      ],
+      "note": "店面与街道、门前设施、电线树叶分别导出。底层保持完整；移动分层后，投影与反射仍需调整。整图保留完整场景光照。",
+      "preview_name": "preview.jpg",
+      "layer_files": [
+        "01_完整店面与街道.png",
+        "02_门前设施.png",
+        "03_电线和树叶.png"
+      ],
+      "image_files": [
+        "01_便利店夜景.png",
+        "02_同机位白模.png"
+      ]
+    }
+  ]
+}
